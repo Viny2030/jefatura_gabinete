@@ -1083,7 +1083,7 @@
     "objeto": "Seguro contra incendio y seguro responsabilidad civil Av. Rivadavia y Anexos",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "12/11/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -1134,7 +1134,7 @@
     "objeto": "Adquisición de Resmas de Papel",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "12/11/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -1870,6 +1870,23 @@
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
   {
+    "numero_proceso": "15-0004-CDI26",
+    "organismo": "15 - Subgerencia de Compras y Contrataciones",
+    "proveedor": "Mantenimiento ascensores CETT",
+    "cuit": "",
+    "tipo_contratacion": "Contratación Directa",
+    "fecha_adjudicacion": "2026-11-27",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Mantenimiento ascensores CETT",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "27/11/2026 14:00 Hrs.",
+    "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
+  },
+  {
     "numero_proceso": "15-0004-LPR23",
     "organismo": "15 - Subgerencia de Compras y Contrataciones",
     "proveedor": "FEMMI S.A.",
@@ -2120,7 +2137,7 @@
     "objeto": "Soporte técnico y reemplazo de partes ilimitadas de hardware",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "19/11/2026 15:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2683,6 +2700,23 @@
     "gestion": "Adorni",
     "estado": "Adjudicado",
     "fecha_apertura": "26/12/2025 15:00 Hrs.",
+    "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
+  },
+  {
+    "numero_proceso": "15-0009-LPU26",
+    "organismo": "15 - Subgerencia de Compras y Contrataciones",
+    "proveedor": "Logística Integral para Transporte Multimodal del Satélite SABIA-Mar y Equipos d",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-11-27",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Logística Integral para Transporte Multimodal del Satélite SABIA-Mar y Equipos de Soporte en Tierra",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "27/11/2026 11:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
   {
@@ -6761,7 +6795,7 @@
     "objeto": "Servicio Plataforma Digital y Subasta Online de Turnos Cotos de Caza – PN Lanín y Nahuel Huapi",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Publicado",
+    "estado": "En Apertura",
     "fecha_apertura": "26/11/2026 11:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -8784,7 +8818,7 @@
     "objeto": "Adquisición de televisor Smart y soporte de tv.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "10/09/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -15907,7 +15941,7 @@
     "objeto": "Servicio de Mantenimiento, Soporte del Sistema SARHA y Liquidación de haberes",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "13/11/2026 10:00 Hrs.",
     "organismo_saf": "173 - Agencia Nacional de Promoción de la Investigación, el Desarrollo Tecnológico y la Innovación"
   },
@@ -17369,7 +17403,7 @@
     "objeto": "servicios de organización, gestión y realización de subastas electrónicas y de intermediación",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "15/09/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -17913,7 +17947,7 @@
     "objeto": "Adquisición de Insumos Informáticos para el uso de la AGENCIA DE ADMINISTRACIÓN DE BIENES DEL ESTADO",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Adjudicado con doc. contractuales generados",
+    "estado": "Adjudicado",
     "fecha_apertura": "15/07/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },

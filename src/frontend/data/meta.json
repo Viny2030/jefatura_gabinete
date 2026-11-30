@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-27 12:11",
+  "generado": "2026-11-30 12:11",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 818,
@@ -17,7 +17,7 @@
     },
     "sgp": {
       "contratos": 271,
-      "contratos_adjudicados": 214,
+      "contratos_adjudicados": 215,
       "contratos_con_monto": 191,
       "personal": 141,
       "personal_identificado": 121,
@@ -27,7 +27,7 @@
     },
     "presidencia": {
       "contratos": 361,
-      "contratos_adjudicados": 241,
+      "contratos_adjudicados": 242,
       "contratos_con_monto": 237,
       "personal": 492,
       "personal_identificado": 243,
@@ -37,8 +37,8 @@
     }
   },
   "jgm_ampliada": {
-    "procesos": 1523,
-    "adjudicados": 1010,
+    "procesos": 1525,
+    "adjudicados": 1011,
     "con_monto": 949,
     "monto_ars": 160363196507.89,
     "monto_usd": 418878686.1999999,
@@ -53,7 +53,7 @@
       },
       {
         "organismo": "106 - Comisión Nacional de Actividades Espaciales (CONAE)",
-        "procesos": 237,
+        "procesos": 239,
         "adjudicados": 178,
         "con_monto": 177,
         "monto_ars": 8492479721.17,
@@ -70,7 +70,7 @@
       {
         "organismo": "107 - Administración de Parques Nacionales",
         "procesos": 171,
-        "adjudicados": 123,
+        "adjudicados": 124,
         "con_monto": 121,
         "monto_ars": 8881084659.009998,
         "monto_usd": 5099774.25
