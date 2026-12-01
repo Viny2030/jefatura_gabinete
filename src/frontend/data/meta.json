@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30 12:11",
+  "generado": "2026-12-01 12:15",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 818,
@@ -18,20 +18,20 @@
     "sgp": {
       "contratos": 271,
       "contratos_adjudicados": 215,
-      "contratos_con_monto": 191,
+      "contratos_con_monto": 192,
       "personal": 141,
       "personal_identificado": 121,
-      "monto_total": 7240651870.83,
+      "monto_total": 7245371710.83,
       "monto_usd": 7376954.68,
       "contratos_usd": 30
     },
     "presidencia": {
       "contratos": 361,
       "contratos_adjudicados": 242,
-      "contratos_con_monto": 237,
+      "contratos_con_monto": 238,
       "personal": 492,
       "personal_identificado": 243,
-      "monto_total": 15314910944.66,
+      "monto_total": 15319410944.66,
       "monto_usd": 525709.0,
       "contratos_usd": 1
     }
@@ -39,8 +39,8 @@
   "jgm_ampliada": {
     "procesos": 1525,
     "adjudicados": 1011,
-    "con_monto": 949,
-    "monto_ars": 160363196507.89,
+    "con_monto": 950,
+    "monto_ars": 160364889307.89,
     "monto_usd": 418878686.1999999,
     "organismos": [
       {
@@ -71,8 +71,8 @@
         "organismo": "107 - Administración de Parques Nacionales",
         "procesos": 171,
         "adjudicados": 124,
-        "con_monto": 121,
-        "monto_ars": 8881084659.009998,
+        "con_monto": 122,
+        "monto_ars": 8882777459.009998,
         "monto_usd": 5099774.25
       },
       {
@@ -126,7 +126,7 @@
     ]
   },
   "datos_al": {
-    "contratos": "2026-11-26",
+    "contratos": "2026-11-30",
     "personal": "2026-11-04",
     "nomina_regenerada_hoy": false
   }
