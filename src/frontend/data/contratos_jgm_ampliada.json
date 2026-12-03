@@ -1083,7 +1083,7 @@
     "objeto": "Seguro contra incendio y seguro responsabilidad civil Av. Rivadavia y Anexos",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "12/11/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -2137,7 +2137,7 @@
     "objeto": "Soporte técnico y reemplazo de partes ilimitadas de hardware",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "19/11/2026 15:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2241,6 +2241,23 @@
     "gestion": "Francos",
     "estado": "Adjudicado",
     "fecha_apertura": "07/04/2025 15:00 Hrs.",
+    "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
+  },
+  {
+    "numero_proceso": "15-0006-CDI26",
+    "organismo": "15 - Subgerencia de Compras y Contrataciones",
+    "proveedor": "Inclinómetro de precisión para el Laboratorio de Ensayos Inerciales del CETT",
+    "cuit": "",
+    "tipo_contratacion": "Contratación Directa",
+    "fecha_adjudicacion": "2026-12-02",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Inclinómetro de precisión para el Laboratorio de Ensayos Inerciales del CETT",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "02/12/2026 11:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
   {
@@ -8194,6 +8211,23 @@
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
   {
+    "numero_proceso": "74-0038-LPU26",
+    "organismo": "74/00 - ADMINISTRACIÓN DE PARQUES NACIONALES - COORDINACIÓN DE CONTRATACIONES",
+    "proveedor": "Adquisición de DOSCIENTOS (200) equipos de telefonía celular rugerizados.",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-12-03",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Adquisición de DOSCIENTOS (200) equipos de telefonía celular rugerizados.",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Publicado",
+    "fecha_apertura": "03/12/2026 09:00 Hrs.",
+    "organismo_saf": "107 - Administración de Parques Nacionales"
+  },
+  {
     "numero_proceso": "74-0039-CDI23",
     "organismo": "74/00 - ADMINISTRACIÓN DE PARQUES NACIONALES - COORDINACIÓN DE CONTRATACIONES",
     "proveedor": "NACION SEGUROS S.A.",
@@ -8903,7 +8937,7 @@
     "objeto": "Adquisición de neumáticos para las Coordinadoras Zona Norte y Zona Sur",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "09/10/2026 09:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9141,7 +9175,7 @@
     "objeto": "Cobertura Seguro de Enseres (transporte Mudanza)",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Pendiente Análisis",
     "fecha_apertura": "02/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9260,7 +9294,7 @@
     "objeto": "Servicio de mantenimiento de ascensores",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "05/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -15941,7 +15975,7 @@
     "objeto": "Servicio de Mantenimiento, Soporte del Sistema SARHA y Liquidación de haberes",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado con doc. contractuales generados",
     "fecha_apertura": "13/11/2026 10:00 Hrs.",
     "organismo_saf": "173 - Agencia Nacional de Promoción de la Investigación, el Desarrollo Tecnológico y la Innovación"
   },
@@ -18610,7 +18644,7 @@
     "objeto": "Adquisición de CIENTO CINCUENTA (150) Monitores de 24”, para AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "18/08/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -18816,6 +18850,23 @@
     "gestion": "Adorni",
     "estado": "Adjudicado",
     "fecha_apertura": "27/02/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
+    "numero_proceso": "392-0016-LPR26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Adquisición de UNA (1) UPS y CUATRO (4) bancos de baterías.",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Privada",
+    "fecha_adjudicacion": "2026-12-02",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Adquisición de UNA (1) UPS y CUATRO (4) bancos de baterías.",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "02/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
@@ -24407,7 +24458,7 @@
     "objeto": "Adquisición de drogas y artículos desinfectantes para el Laboratorio del BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "22/10/2026 10:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },
@@ -24526,7 +24577,7 @@
     "objeto": "Adquisición de material plástico, descartable y otros insumos para el Laboratorio del BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "30/10/2026 10:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },
@@ -24611,7 +24662,7 @@
     "objeto": "Servicio de mantenimiento preventivo y correctivo de los equipos críticos del Laboratorio BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "18/11/2026 11:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },
