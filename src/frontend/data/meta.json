@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08 01:20",
+  "generado": "2026-12-08 23:09",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 818,
@@ -39,8 +39,8 @@
   "jgm_ampliada": {
     "procesos": 1528,
     "adjudicados": 1012,
-    "con_monto": 950,
-    "monto_ars": 160364889307.89,
+    "con_monto": 951,
+    "monto_ars": 160444377307.89,
     "monto_usd": 418878686.1999999,
     "organismos": [
       {
@@ -119,8 +119,8 @@
         "organismo": "173 - Agencia Nacional de Promoción de la Investigación, el Desarrollo Tecnológico y la Innovación",
         "procesos": 45,
         "adjudicados": 30,
-        "con_monto": 29,
-        "monto_ars": 296058669.34000003,
+        "con_monto": 30,
+        "monto_ars": 375546669.34000003,
         "monto_usd": 314.25
       }
     ]
