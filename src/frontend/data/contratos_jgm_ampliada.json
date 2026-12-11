@@ -471,7 +471,7 @@
     "objeto": "Adquisición de una Infraestructura de Red – Equipamiento Telecomunicaciones CONICET",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Pendiente Análisis",
+    "estado": "Adjudicado",
     "fecha_apertura": "15/10/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -1185,7 +1185,7 @@
     "objeto": "Servicio de desinfección, desratización y limpieza de tanques",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "19/11/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -2309,6 +2309,23 @@
     "gestion": "Francos",
     "estado": "En Apertura",
     "fecha_apertura": "18/08/2025 15:00 Hrs.",
+    "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
+  },
+  {
+    "numero_proceso": "15-0006-LPR26",
+    "organismo": "15 - Subgerencia de Compras y Contrataciones",
+    "proveedor": "Servicio de desinfección para el Centro Espacial Teófilo Tabanera - Córdoba",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Privada",
+    "fecha_adjudicacion": "2026-12-04",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Servicio de desinfección para el Centro Espacial Teófilo Tabanera - Córdoba",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "04/12/2026 14:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
   {
@@ -7067,7 +7084,7 @@
     "objeto": "servicio de alquiler de cochera fija para el vehículo oficial Ford Ranger KZZ513 que forma parte de",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "15/10/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -8036,7 +8053,7 @@
     "objeto": "Adquisición de motores  para embarcaciones.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "12/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -8160,6 +8177,23 @@
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
   {
+    "numero_proceso": "74-0036-LPU26",
+    "organismo": "74/00 - ADMINISTRACIÓN DE PARQUES NACIONALES - COORDINACIÓN DE CONTRATACIONES",
+    "proveedor": "instalación de módulos sanitarios prefabricados en PN TIERRA DEL FUEGO",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-12-09",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "instalación de módulos sanitarios prefabricados en PN TIERRA DEL FUEGO",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "09/12/2026 10:00 Hrs.",
+    "organismo_saf": "107 - Administración de Parques Nacionales"
+  },
+  {
     "numero_proceso": "74-0037-CDI23",
     "organismo": "74/00 - ADMINISTRACIÓN DE PARQUES NACIONALES - COORDINACIÓN DE CONTRATACIONES",
     "proveedor": "CORREO OFICIAL DE LA REPÚBLICA ARGENTINA S.A..",
@@ -8223,7 +8257,7 @@
     "objeto": "Adquisición de DOSCIENTOS (200) equipos de telefonía celular rugerizados.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Publicado",
+    "estado": "En Apertura",
     "fecha_apertura": "03/12/2026 09:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -8937,7 +8971,7 @@
     "objeto": "Adquisición de neumáticos para las Coordinadoras Zona Norte y Zona Sur",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "09/10/2026 09:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9175,7 +9209,7 @@
     "objeto": "Cobertura Seguro de Enseres (transporte Mudanza)",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Pendiente Análisis",
+    "estado": "Pendiente Adjudicaci?n",
     "fecha_apertura": "02/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9209,7 +9243,7 @@
     "objeto": "Adquisición de armas largas.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "13/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9294,7 +9328,7 @@
     "objeto": "Servicio de mantenimiento de ascensores",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "05/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -10195,7 +10229,7 @@
     "objeto": "NEPTUNO NAAP SOFTWARE –GESTIÓN DE ACTIVOS E INVENTARIO– FISCALIZACIONES DE INFRAESTRUCTURA EN SITIO",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Dejado Sin Efecto",
     "fecha_apertura": "20/10/2026 11:30 Hrs.",
     "organismo_saf": "207 - Ente Nacional de Comunicaciones (ENACOM)"
   },
@@ -15975,7 +16009,7 @@
     "objeto": "Servicio de Mantenimiento, Soporte del Sistema SARHA y Liquidación de haberes",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Adjudicado con doc. contractuales generados",
+    "estado": "Adjudicado",
     "fecha_apertura": "13/11/2026 10:00 Hrs.",
     "organismo_saf": "173 - Agencia Nacional de Promoción de la Investigación, el Desarrollo Tecnológico y la Innovación"
   },
@@ -16706,7 +16740,7 @@
     "objeto": "Concesión de Uso para explotación comercial- Locales calle San Martin N° 652/658 Prov. SAN LUIS",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "En Evaluacion",
     "fecha_apertura": "19/08/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -18644,7 +18678,7 @@
     "objeto": "Adquisición de CIENTO CINCUENTA (150) Monitores de 24”, para AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Pendiente Adjudicaci?n",
     "fecha_apertura": "18/08/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -19108,6 +19142,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0019-LPR26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Adquisición de QUINCE (15) Teléfonos Celulares Gama Media/Alta y accesorios para",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Privada",
+    "fecha_adjudicacion": "2026-12-04",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Adquisición de QUINCE (15) Teléfonos Celulares Gama Media/Alta y accesorios para AABE.",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "04/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0019-SPU22",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "Oscar eduardo Gonzalez filippa",
@@ -19173,6 +19224,23 @@
     "gestion": "Pre-Milei",
     "estado": "Adjudicado",
     "fecha_apertura": "18/08/2023 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
+    "numero_proceso": "392-0020-LPR26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Servicio de mantenimiento preventivo y correctivo de equipos de aire acondiciona",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Privada",
+    "fecha_adjudicacion": "2026-12-04",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Servicio de mantenimiento preventivo y correctivo de equipos de aire acondicionado para la AABE.",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "04/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
@@ -20769,7 +20837,7 @@
     "objeto": "Venta LOTE 4 vehículos",
     "ejercicio": 2026,
     "gestion": "Adorni",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "23/06/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21131,6 +21199,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0060-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta de vehículo. Marca: Volkswagen, Modelo: Vento 2.5, Sedan 4 Ptas, Año: 2010",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-09",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta de vehículo. Marca: Volkswagen, Modelo: Vento 2.5, Sedan 4 Ptas, Año: 2010 Dominio: JJL570",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "09/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0061-SPU26",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "Vehículo Anses - Marca: Peugeot, Modelo: Partner Patagonica Vtc Plus 1.6, Domini",
@@ -21301,6 +21386,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0068-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta de vehículo MARCA: MERCEDES BENZ, MODELO: SPRINTER 415 CDI -C 3665 Te, DOM",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-04",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta de vehículo MARCA: MERCEDES BENZ, MODELO: SPRINTER 415 CDI -C 3665 Te, DOMINIO:  NIE279.",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "04/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0069-SPU25",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "Inmuebles Calle 39 S/Nº entre calles 29 y 30 - Parcelas 13 y 14 -  La Plata - Pc",
@@ -21449,7 +21551,7 @@
     "objeto": "Venta Inmueble Santos Dumont Nº 2.677 - CIUDAD AUTÓNOMA DE BUENOS AIRES",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "18/09/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21604,6 +21706,23 @@
     "gestion": "Adorni",
     "estado": "Dejado Sin Efecto",
     "fecha_apertura": "18/02/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
+    "numero_proceso": "392-0085-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta de vehículo. Marca: CITROEN, Modelo: C4 SEDAN 2.0I 16V SX, Dominio: IJL985",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-10",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta de vehículo. Marca: CITROEN, Modelo: C4 SEDAN 2.0I 16V SX, Dominio: IJL985",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Dejado Sin Efecto",
+    "fecha_apertura": "10/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
@@ -24101,7 +24220,7 @@
     "objeto": "Adquisición insumos para el Laboratorio del BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "23/10/2026 10:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },
@@ -24458,7 +24577,7 @@
     "objeto": "Adquisición de drogas y artículos desinfectantes para el Laboratorio del BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "22/10/2026 10:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },
@@ -24662,7 +24781,7 @@
     "objeto": "Servicio de mantenimiento preventivo y correctivo de los equipos críticos del Laboratorio BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "18/11/2026 11:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },

@@ -1788,7 +1788,7 @@
     "objeto": "Adquisición 1 equipo autoelevador de dos columnas electro-hidráulico - Dpto Transporte Terrestre",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Fracasado",
+    "estado": "Dejado Sin Efecto",
     "fecha_apertura": "26/10/2026 12:00 Hrs."
   },
   {
@@ -1948,7 +1948,7 @@
     "objeto": "Adquisición de Artículos de Librería y útiles de oficina para áreas de la Secretaría General.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Pendiente Adjudicaci?n",
     "fecha_apertura": "27/10/2026 12:00 Hrs."
   },
   {
@@ -2156,7 +2156,7 @@
     "objeto": "Adquisición de repuestos tipo autopartes para vehículos de la flota de la Presidencia de la Nación.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "22/10/2026 12:00 Hrs."
   },
   {
@@ -2348,7 +2348,7 @@
     "objeto": "Provisión de productos secos de almacén, con destino a CR y RPO",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Pendiente Adjudicaci?n",
     "fecha_apertura": "15/09/2026 12:00 Hrs."
   },
   {
@@ -2444,7 +2444,7 @@
     "objeto": "Puesta en valor, certific.,mantenim. prev., correct. y ot, adq. de materiales  red de incendios SGP",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Pendiente Análisis",
     "fecha_apertura": "28/10/2026 12:00 Hrs."
   },
   {
@@ -2652,7 +2652,7 @@
     "objeto": "Adquisición de Equipamiento Tecnológico para la SECRETARÍA GENERAL de la PRESIDENCIAL DE LA NACION.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "19/10/2026 12:00 Hrs."
   },
   {
@@ -2844,7 +2844,7 @@
     "objeto": "Servicio integral de reparación y mantenimiento preventivo y correctivo del Data Center.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "05/11/2026 12:00 Hrs."
   },
   {

@@ -384,6 +384,22 @@
     "fecha_apertura": "03/11/2025 13:00 Hrs."
   },
   {
+    "numero_proceso": "83-0004-LPU26",
+    "organismo": "83/000 - Dirección General de Administración Financiera - MC",
+    "proveedor": "Servicio de mantenimiento preventivo y correctivo de aires acondicionados",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-12-04",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Servicio de mantenimiento preventivo y correctivo de aires acondicionados",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "04/12/2026 13:00 Hrs."
+  },
+  {
     "numero_proceso": "83-0005-CDI23",
     "organismo": "83/000 - Dirección General de Administración Financiera - MC",
     "proveedor": "OTIS ARGENTINA S.A.",
@@ -588,7 +604,7 @@
     "objeto": "Contratación de un servicio de envíos masivos de email, automatización y data marketing",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "14/10/2026 13:00 Hrs."
   },
   {
@@ -892,7 +908,7 @@
     "objeto": "Contratación del alquiler (derecho de uso) de material orquestal",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Dejado Sin Efecto",
     "fecha_apertura": "07/10/2026 13:00 Hrs."
   },
   {
@@ -4556,7 +4572,7 @@
     "objeto": "Licencias Veeam",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "13/11/2026 09:00 Hrs."
   },
   {

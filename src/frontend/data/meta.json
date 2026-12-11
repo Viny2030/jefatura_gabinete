@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-10 02:28",
+  "generado": "2026-12-11 05:21",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
-  "total_contratos": 818,
+  "total_contratos": 819,
   "total_personal": 1343,
   "ramas": {
     "jgm": {
@@ -17,7 +17,7 @@
     },
     "sgp": {
       "contratos": 271,
-      "contratos_adjudicados": 215,
+      "contratos_adjudicados": 216,
       "contratos_con_monto": 192,
       "personal": 141,
       "personal_identificado": 121,
@@ -26,34 +26,34 @@
       "contratos_usd": 30
     },
     "presidencia": {
-      "contratos": 361,
+      "contratos": 362,
       "contratos_adjudicados": 242,
       "contratos_con_monto": 238,
       "personal": 492,
       "personal_identificado": 243,
-      "monto_total": 15319410944.66,
+      "monto_total": 15319410944.660002,
       "monto_usd": 525709.0,
       "contratos_usd": 1
     }
   },
   "jgm_ampliada": {
-    "procesos": 1528,
-    "adjudicados": 1012,
+    "procesos": 1535,
+    "adjudicados": 1017,
     "con_monto": 951,
     "monto_ars": 160444377307.89,
     "monto_usd": 418878686.1999999,
     "organismos": [
       {
         "organismo": "205 - Agencia de Administración de Bienes del Estado (AABE)",
-        "procesos": 456,
-        "adjudicados": 228,
+        "procesos": 461,
+        "adjudicados": 230,
         "con_monto": 213,
-        "monto_ars": 108814738826.16998,
+        "monto_ars": 108814738826.17,
         "monto_usd": 292815325.14
       },
       {
         "organismo": "106 - Comisión Nacional de Actividades Espaciales (CONAE)",
-        "procesos": 240,
+        "procesos": 241,
         "adjudicados": 178,
         "con_monto": 177,
         "monto_ars": 8492479721.17,
@@ -69,8 +69,8 @@
       },
       {
         "organismo": "107 - Administración de Parques Nacionales",
-        "procesos": 172,
-        "adjudicados": 124,
+        "procesos": 173,
+        "adjudicados": 125,
         "con_monto": 122,
         "monto_ars": 8882777459.009998,
         "monto_usd": 5099774.25
@@ -86,7 +86,7 @@
       {
         "organismo": "121 - Banco Nacional de Datos Genéticos",
         "procesos": 80,
-        "adjudicados": 67,
+        "adjudicados": 68,
         "con_monto": 65,
         "monto_ars": 1987409524.3600001,
         "monto_usd": 0.0
@@ -94,7 +94,7 @@
       {
         "organismo": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)",
         "procesos": 77,
-        "adjudicados": 60,
+        "adjudicados": 61,
         "con_monto": 24,
         "monto_ars": 3688794484.4300003,
         "monto_usd": 366957.28
