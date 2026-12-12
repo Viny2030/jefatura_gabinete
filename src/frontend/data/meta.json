@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11 05:21",
+  "generado": "2026-12-12 05:10",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 819,
@@ -18,10 +18,10 @@
     "sgp": {
       "contratos": 271,
       "contratos_adjudicados": 216,
-      "contratos_con_monto": 192,
+      "contratos_con_monto": 193,
       "personal": 141,
       "personal_identificado": 121,
-      "monto_total": 7245371710.83,
+      "monto_total": 7263619710.83,
       "monto_usd": 7376954.68,
       "contratos_usd": 30
     },
@@ -39,17 +39,17 @@
   "jgm_ampliada": {
     "procesos": 1535,
     "adjudicados": 1017,
-    "con_monto": 951,
-    "monto_ars": 160444377307.89,
-    "monto_usd": 418878686.1999999,
+    "con_monto": 957,
+    "monto_ars": 160477307780.93,
+    "monto_usd": 421690556.08000004,
     "organismos": [
       {
         "organismo": "205 - Agencia de Administración de Bienes del Estado (AABE)",
         "procesos": 461,
         "adjudicados": 230,
-        "con_monto": 213,
-        "monto_ars": 108814738826.17,
-        "monto_usd": 292815325.14
+        "con_monto": 216,
+        "monto_ars": 108814837816.17,
+        "monto_usd": 295438280.14
       },
       {
         "organismo": "106 - Comisión Nacional de Actividades Espaciales (CONAE)",
@@ -71,8 +71,8 @@
         "organismo": "107 - Administración de Parques Nacionales",
         "procesos": 173,
         "adjudicados": 125,
-        "con_monto": 122,
-        "monto_ars": 8882777459.009998,
+        "con_monto": 123,
+        "monto_ars": 8884937459.009998,
         "monto_usd": 5099774.25
       },
       {
@@ -87,17 +87,17 @@
         "organismo": "121 - Banco Nacional de Datos Genéticos",
         "procesos": 80,
         "adjudicados": 68,
-        "con_monto": 65,
-        "monto_ars": 1987409524.3600001,
+        "con_monto": 66,
+        "monto_ars": 2018081007.4,
         "monto_usd": 0.0
       },
       {
         "organismo": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)",
         "procesos": 77,
         "adjudicados": 61,
-        "con_monto": 24,
+        "con_monto": 25,
         "monto_ars": 3688794484.4300003,
-        "monto_usd": 366957.28
+        "monto_usd": 555872.16
       },
       {
         "organismo": "336 - Secretaría de Innovación, Ciencia y Tecnología",
@@ -126,7 +126,7 @@
     ]
   },
   "datos_al": {
-    "contratos": "2026-12-03",
+    "contratos": "2026-12-11",
     "personal": "2026-11-04",
     "nomina_regenerada_hoy": false
   }
