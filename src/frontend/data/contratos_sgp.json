@@ -1948,7 +1948,7 @@
     "objeto": "Adquisición de Artículos de Librería y útiles de oficina para áreas de la Secretaría General.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Pendiente Adjudicaci?n",
+    "estado": "Adjudicado",
     "fecha_apertura": "27/10/2026 12:00 Hrs."
   },
   {
@@ -2204,7 +2204,7 @@
     "objeto": "Provisión de artículos de higiene y limpieza, por 6 meses, con opción a prórroga, para deps. de SGP",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "07/09/2026 12:00 Hrs."
   },
   {
@@ -2284,7 +2284,7 @@
     "objeto": "Adquisición de Distintivos y Presentes Institucionales de Casa Militar.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "12/11/2026 12:00 Hrs."
   },
   {
@@ -2444,7 +2444,7 @@
     "objeto": "Puesta en valor, certific.,mantenim. prev., correct. y ot, adq. de materiales  red de incendios SGP",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Pendiente Análisis",
+    "estado": "Adjudicado",
     "fecha_apertura": "28/10/2026 12:00 Hrs."
   },
   {
@@ -2556,7 +2556,7 @@
     "objeto": "Adquisición de productos cárnicos y de pescadería con destino a CASA DE GOBIERNO y R.P.O.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "16/09/2026 12:00 Hrs."
   },
   {
@@ -3022,6 +3022,22 @@
     "gestion": "Francos",
     "estado": "Adjudicado",
     "fecha_apertura": "27/01/2025 12:00 Hrs."
+  },
+  {
+    "numero_proceso": "23-0022-LPU26",
+    "organismo": "23/000 - Dirección General de Administración - SG",
+    "proveedor": "Servicio de mantenimiento de CCTV y cámaras digitales (IP) pertenecientes a depe",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-12-15",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Servicio de mantenimiento de CCTV y cámaras digitales (IP) pertenecientes a dependencias de la SGP",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Publicado",
+    "fecha_apertura": "15/12/2026 10:00 Hrs."
   },
   {
     "numero_proceso": "23-0023-CDI23",

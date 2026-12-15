@@ -1134,7 +1134,7 @@
     "objeto": "Adquisición de Resmas de Papel",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "12/11/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -1185,7 +1185,7 @@
     "objeto": "Servicio de desinfección, desratización y limpieza de tanques",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "19/11/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -1204,6 +1204,23 @@
     "gestion": "Pre-Milei",
     "estado": "Adjudicado",
     "fecha_apertura": "23/10/2023 12:00 Hrs.",
+    "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
+  },
+  {
+    "numero_proceso": "91-0016-CDI26",
+    "organismo": "91/00 - Departamento de Compras, Mantenimiento y Suministros",
+    "proveedor": "BANCOS PLEGABLES PARA EVACUACIÓN 2026",
+    "cuit": "",
+    "tipo_contratacion": "Contratación Directa",
+    "fecha_adjudicacion": "2026-12-14",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "BANCOS PLEGABLES PARA EVACUACIÓN 2026",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "14/12/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
   {
@@ -1950,7 +1967,7 @@
     "objeto": "Alquiler de fotocopiadoras para las sedes de la CONAE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "16/11/2026 15:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2394,6 +2411,23 @@
     "gestion": "Francos",
     "estado": "Adjudicado",
     "fecha_apertura": "07/04/2025 15:00 Hrs.",
+    "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
+  },
+  {
+    "numero_proceso": "15-0007-CDI26",
+    "organismo": "15 - Subgerencia de Compras y Contrataciones",
+    "proveedor": "Contratación del servicio de mediciones de radiación emitida por los equipos de ",
+    "cuit": "",
+    "tipo_contratacion": "Contratación Directa",
+    "fecha_adjudicacion": "2026-12-14",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Contratación del servicio de mediciones de radiación emitida por los equipos de Rayos X de la CONAE",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "14/12/2026 15:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
   {
@@ -7798,7 +7832,7 @@
     "objeto": "Adquisición de 1 (UNA) Retroexcavadora",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "16/10/2026 09:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -8053,7 +8087,7 @@
     "objeto": "Adquisición de motores  para embarcaciones.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "12/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -8971,7 +9005,7 @@
     "objeto": "Adquisición de neumáticos para las Coordinadoras Zona Norte y Zona Sur",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Preadjudicado",
     "fecha_apertura": "09/10/2026 09:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9209,7 +9243,7 @@
     "objeto": "Cobertura Seguro de Enseres (transporte Mudanza)",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Pendiente Adjudicaci?n",
+    "estado": "Adjudicado con doc. contractuales generados",
     "fecha_apertura": "02/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -17136,6 +17170,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0005-CPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Concesión de Uso para la explotación comercial del Complejo Unidad Turística Cha",
+    "cuit": "",
+    "tipo_contratacion": "Concurso Público",
+    "fecha_adjudicacion": "2026-12-14",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Concesión de Uso para la explotación comercial del Complejo Unidad Turística Chapadmalal.",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "14/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0005-LPR23",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "Provisión de neumáticos y servicio de gomería, alineacion, balanceo p/flota auto",
@@ -19324,7 +19375,7 @@
     "objeto": "Adquisición Licencias por suscripción anual del software de diseño AutoCAD, para la AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "20/11/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21791,6 +21842,23 @@
     "gestion": "Adorni",
     "estado": "Dejado Sin Efecto",
     "fecha_apertura": "19/11/2025 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
+    "numero_proceso": "392-0087-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta Inmueble Avenida Monroe N° 4.595/99 - CIUDAD AUTÓNOMA DE BUENOS AIRES",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-11",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta Inmueble Avenida Monroe N° 4.595/99 - CIUDAD AUTÓNOMA DE BUENOS AIRES",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "11/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
@@ -25954,7 +26022,7 @@
     "objeto": "Servicio de locación, mantenimiento y gestión integral de impresiones digitales.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "20/11/2026 12:00 Hrs.",
     "organismo_saf": "209 - Agencia de Acceso a la Información Pública"
   },
