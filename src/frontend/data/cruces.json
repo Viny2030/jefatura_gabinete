@@ -1,9 +1,9 @@
 {
-  "generado_en": "2026-12-14T22:08:20.456080",
-  "total": 17,
+  "generado_en": "2026-12-16T00:57:56.614817",
+  "total": 18,
   "altos": 0,
-  "medios": 17,
-  "monto_total": 177588140.10999998,
+  "medios": 18,
+  "monto_total": 196788140.10999998,
   "por_area": {
     "jgm": {
       "total": 10,
@@ -14,7 +14,7 @@
       "altos": 0
     },
     "presidencia": {
-      "total": 6,
+      "total": 7,
       "altos": 0
     }
   },
@@ -82,6 +82,22 @@
       "fecha": "2026-10-19",
       "link": "https://comprar.gob.ar/BuscarAvanzado.aspx (proceso 83-0001-CDI26)",
       "contratos": 1
+    },
+    {
+      "nivel": "MEDIO",
+      "area": "presidencia",
+      "tipo": "Apellido en razón social — posible vínculo",
+      "funcionario": "BARROS, Diego Fernando",
+      "cargo": "Director/a",
+      "gestion": "Francos",
+      "empresa": "BARROS, CARLOS MANUEL",
+      "cuit": "27298260641",
+      "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
+      "monto": 19200000.0,
+      "monto_fmt": "$19,2 M",
+      "fecha": "2026-12-15",
+      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422268/20261215",
+      "contratos": 2
     },
     {
       "nivel": "MEDIO",
