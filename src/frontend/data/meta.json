@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15 09:31",
+  "generado": "2026-12-16 05:35",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 820,
@@ -126,7 +126,7 @@
     ]
   },
   "datos_al": {
-    "contratos": "2026-12-12",
+    "contratos": "2026-12-15",
     "personal": "2026-11-04",
     "nomina_regenerada_hoy": false
   }
