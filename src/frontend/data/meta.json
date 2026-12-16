@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 05:35",
+  "generado": "2026-12-16 20:48",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 820,
@@ -18,10 +18,10 @@
     "sgp": {
       "contratos": 272,
       "contratos_adjudicados": 219,
-      "contratos_con_monto": 193,
+      "contratos_con_monto": 196,
       "personal": 141,
       "personal_identificado": 121,
-      "monto_total": 7263619710.83,
+      "monto_total": 7388100970.83,
       "monto_usd": 7376954.68,
       "contratos_usd": 30
     },
@@ -39,9 +39,9 @@
   "jgm_ampliada": {
     "procesos": 1539,
     "adjudicados": 1020,
-    "con_monto": 957,
-    "monto_ars": 160477307780.93,
-    "monto_usd": 421690556.08000004,
+    "con_monto": 960,
+    "monto_ars": 160481368820.93,
+    "monto_usd": 421790056.08,
     "organismos": [
       {
         "organismo": "205 - Agencia de Administración de Bienes del Estado (AABE)",
@@ -71,9 +71,9 @@
         "organismo": "107 - Administración de Parques Nacionales",
         "procesos": 173,
         "adjudicados": 127,
-        "con_monto": 123,
-        "monto_ars": 8884937459.009998,
-        "monto_usd": 5099774.25
+        "con_monto": 125,
+        "monto_ars": 8887086419.01,
+        "monto_usd": 5199274.25
       },
       {
         "organismo": "207 - Ente Nacional de Comunicaciones (ENACOM)",
@@ -95,8 +95,8 @@
         "organismo": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)",
         "procesos": 78,
         "adjudicados": 62,
-        "con_monto": 25,
-        "monto_ars": 3688794484.4300003,
+        "con_monto": 26,
+        "monto_ars": 3690706564.4300003,
         "monto_usd": 555872.16
       },
       {
