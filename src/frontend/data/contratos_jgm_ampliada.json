@@ -170,6 +170,23 @@
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
   {
+    "numero_proceso": "91-0001-LPU26",
+    "organismo": "91/00 - Departamento de Compras, Mantenimiento y Suministros",
+    "proveedor": "Provisión de servidores con servicio de implementación",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-12-17",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Provisión de servidores con servicio de implementación",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Publicado",
+    "fecha_apertura": "17/12/2026 10:00 Hrs.",
+    "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
+  },
+  {
     "numero_proceso": "91-0002-CDI23",
     "organismo": "91/00 - Departamento de Compras, Mantenimiento y Suministros",
     "proveedor": "Insumos para el Archivo general del CONICET- GOYS-",
@@ -2494,7 +2511,7 @@
     "objeto": "Servicio de traslado de personal crítico del Centro Espacial teófilo Tabanera",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "17/11/2026 11:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2598,6 +2615,23 @@
     "gestion": "Francos",
     "estado": "Adjudicado",
     "fecha_apertura": "12/08/2025 15:00 Hrs.",
+    "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
+  },
+  {
+    "numero_proceso": "15-0008-LPR26",
+    "organismo": "15 - Subgerencia de Compras y Contrataciones",
+    "proveedor": "Servicio de mantenimiento de torres de comunicaciones y pararrayos del CEMB y CE",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Privada",
+    "fecha_adjudicacion": "2026-12-17",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Servicio de mantenimiento de torres de comunicaciones y pararrayos del CEMB y CEPI",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Publicado",
+    "fecha_apertura": "17/12/2026 15:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
   {
@@ -8121,7 +8155,7 @@
     "objeto": "Adquisición de camionetas para distintas áreas protegidas de la Administración de Parques Nacionales",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "19/11/2026 09:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -8291,7 +8325,7 @@
     "objeto": "Adquisición de DOSCIENTOS (200) equipos de telefonía celular rugerizados.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "03/12/2026 09:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9243,7 +9277,7 @@
     "objeto": "Cobertura Seguro de Enseres (transporte Mudanza)",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Adjudicado con doc. contractuales generados",
+    "estado": "Adjudicado",
     "fecha_apertura": "02/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9277,7 +9311,7 @@
     "objeto": "Adquisición de armas largas.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Fracasado",
     "fecha_apertura": "13/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -17624,7 +17658,7 @@
     "objeto": "Adquisición de VEINTICUATRO (24) Licencias SketchUp Studio destinadas a ser usadas en la AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "16/11/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -19375,7 +19409,7 @@
     "objeto": "Adquisición Licencias por suscripción anual del software de diseño AutoCAD, para la AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "20/11/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -20361,7 +20395,7 @@
     "objeto": "VENTA EN LOTE DE 5 VEHICULOS",
     "ejercicio": 2025,
     "gestion": "Francos",
-    "estado": "Desierto",
+    "estado": "Dejado Sin Efecto",
     "fecha_apertura": "31/10/2025 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -20531,7 +20565,7 @@
     "objeto": "Venta en LOTE de CINCO (5) vehiculos",
     "ejercicio": 2025,
     "gestion": "Adorni",
-    "estado": "Desierto",
+    "estado": "Dejado Sin Efecto",
     "fecha_apertura": "04/11/2025 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -20582,7 +20616,7 @@
     "objeto": "Venta en LOTE de CINCO (5) vehiculos LOTE 2",
     "ejercicio": 2025,
     "gestion": "Adorni",
-    "estado": "Desierto",
+    "estado": "Dejado Sin Efecto",
     "fecha_apertura": "05/11/2025 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21216,6 +21250,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0058-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Vehículo - Marca: Volkswagen, Modelo: Bora Tdi,  Año: 2008, Dominio: HYS598",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-16",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Vehículo - Marca: Volkswagen, Modelo: Bora Tdi,  Año: 2008, Dominio: HYS598",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "16/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0059-SPU25",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "americo costa",
@@ -21335,6 +21386,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0064-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta Vehículo Marca: Mercedes Benz, Modelo:  Sprinter 415 Cdi-C 3665 Te, Año: 2",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-17",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta Vehículo Marca: Mercedes Benz, Modelo:  Sprinter 415 Cdi-C 3665 Te, Año: 2013, DOMINIO: NIE273",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Publicado",
+    "fecha_apertura": "17/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0065-SPU25",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "Venta en LOTE de CINCO (5) vehiculos",
@@ -21449,7 +21517,7 @@
     "objeto": "Venta de vehículo MARCA: MERCEDES BENZ, MODELO: SPRINTER 415 CDI -C 3665 Te, DOMINIO:  NIE279.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "04/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21505,6 +21573,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0071-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta del Vehiculo MARCA: VOLKSWAGEN, MODELO: VENTO 2.5 SEDAN 4PTAS, AÑO: 2010, ",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-16",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta del Vehiculo MARCA: VOLKSWAGEN, MODELO: VENTO 2.5 SEDAN 4PTAS, AÑO: 2010, DOMINIO: JAT827",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "16/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0072-SPU24",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "LEONARDO JAVIER VARTANIAN",
@@ -21553,6 +21638,23 @@
     "gestion": "Adorni",
     "estado": "Desierto",
     "fecha_apertura": "21/05/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
+    "numero_proceso": "392-0073-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta Vehiculo MARCA: MERCEDES BENZ, MODELO: SPRINTER 415 CDI-C 3665 TE, AÑO: 20",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-17",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta Vehiculo MARCA: MERCEDES BENZ, MODELO: SPRINTER 415 CDI-C 3665 TE, AÑO: 2013, DOMINIO: NIE277",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Publicado",
+    "fecha_apertura": "17/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
@@ -24288,7 +24390,7 @@
     "objeto": "Adquisición insumos para el Laboratorio del BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "23/10/2026 10:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },
@@ -24764,7 +24866,7 @@
     "objeto": "Adquisición de material plástico, descartable y otros insumos para el Laboratorio del BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "30/10/2026 10:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },
@@ -26022,7 +26124,7 @@
     "objeto": "Servicio de locación, mantenimiento y gestión integral de impresiones digitales.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "20/11/2026 12:00 Hrs.",
     "organismo_saf": "209 - Agencia de Acceso a la Información Pública"
   },

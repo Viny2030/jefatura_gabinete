@@ -460,7 +460,7 @@
     "objeto": "Adquisición de Insumos de Pinturería",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "16/09/2026 13:00 Hrs."
   },
   {
@@ -4494,6 +4494,22 @@
     "gestion": "Adorni",
     "estado": "Dejado Sin Efecto",
     "fecha_apertura": "14/11/2025 11:00 Hrs."
+  },
+  {
+    "numero_proceso": "300-0004-CDI26",
+    "organismo": "300/000 - Dirección General de Administración - SECLyT",
+    "proveedor": "Suscripción a las publicaciones periódicas de LA LEY S.A.U.E. e I. para el año 2",
+    "cuit": "",
+    "tipo_contratacion": "Contratación Directa",
+    "fecha_adjudicacion": "2026-12-16",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Suscripción a las publicaciones periódicas de LA LEY S.A.U.E. e I. para el año 2027.",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "16/12/2026 10:00 Hrs."
   },
   {
     "numero_proceso": "300-0004-LPR23",
