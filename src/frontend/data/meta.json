@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17 17:40",
+  "generado": "2026-12-18 17:25",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 821,
@@ -18,10 +18,10 @@
     "sgp": {
       "contratos": 272,
       "contratos_adjudicados": 221,
-      "contratos_con_monto": 196,
+      "contratos_con_monto": 198,
       "personal": 141,
       "personal_identificado": 121,
-      "monto_total": 7388100970.83,
+      "monto_total": 7793268027.43,
       "monto_usd": 7376954.68,
       "contratos_usd": 30
     },
@@ -39,8 +39,8 @@
   "jgm_ampliada": {
     "procesos": 1545,
     "adjudicados": 1021,
-    "con_monto": 960,
-    "monto_ars": 160481368820.93,
+    "con_monto": 961,
+    "monto_ars": 160500871014.08,
     "monto_usd": 421790056.08,
     "organismos": [
       {
@@ -87,8 +87,8 @@
         "organismo": "121 - Banco Nacional de Datos Genéticos",
         "procesos": 80,
         "adjudicados": 69,
-        "con_monto": 66,
-        "monto_ars": 2018081007.4,
+        "con_monto": 67,
+        "monto_ars": 2037583200.55,
         "monto_usd": 0.0
       },
       {
@@ -126,7 +126,7 @@
     ]
   },
   "datos_al": {
-    "contratos": "2026-12-16",
+    "contratos": "2026-12-17",
     "personal": "2026-11-04",
     "nomina_regenerada_hoy": false
   }
