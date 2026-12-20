@@ -2,7 +2,7 @@
 
 Contratos, nómina de autoridades y alertas de posible conflicto de interés en la Jefatura de Gabinete de Ministros, la Secretaría General de la Presidencia y la Presidencia de la Nación.
 
-Versión del manual: noviembre de 2026 · jefatura.ecosistematransparencia.com.ar
+Versión del manual: diciembre de 2026 · jefatura.ecosistematransparencia.com.ar
 
 ## 1. Qué es el Monitor
 
@@ -20,7 +20,7 @@ Todos los datos provienen de fuentes públicas oficiales. El portal no requiere 
 
 | Página | Qué muestra |
 |---|---|
-| Inicio (`index.html`) | Totales generales (cargos monitoreados, procesos de compra, montos adjudicados, alertas) y una tarjeta por organismo. Arriba, el indicador de actualización: fecha de procesamiento, fecha de los contratos y fecha de la nómina. |
+| Inicio (`index.html`) | Totales generales (cargos monitoreados, procesos de compra, montos adjudicados, alertas) y una tarjeta por organismo. Arriba, el indicador de actualización: fecha de procesamiento, fecha de los contratos y fecha de la nómina. Incluye la ficha de datos del sitio (sección 6.4). |
 | JGM (`jgm.html`) | Ficha de la Jefatura de Gabinete: jefes de gabinete por gestión, contratos y procesos, personal por jerarquía y escalafón, alertas, ejecución presupuestaria (crédito vigente, programas e incisos) y procesos de los organismos de la jurisdicción. |
 | SGP (`sgp.html`) | Ficha de la Secretaría General: contratos y adjudicaciones, personal, alertas y decretos de designación. |
 | Presidencia (`presidencia.html`) | Ficha de Presidencia: contratos y adjudicaciones, personal, alertas e informes de auditoría interna de la SIGEN (SAF 109). |
@@ -78,7 +78,19 @@ Las líneas punteadas son alertas de nivel medio o bajo y las continuas, de nive
 
 Cada ficha tiene un chat que responde con los datos publicados de ese organismo (contratos, montos, estados, personal). Usa un modelo Claude de Anthropic, configurado en el servidor con la variable `ANTHROPIC_MODEL`.
 
+Qué se le puede preguntar:
+
+- **Contratos**, por nombre de empresa, palabra del objeto, CUIT, número de proceso u organismo. No distingue tildes ni mayúsculas, y "S.A." equivale a "SA". También busca en el objeto: "Microsoft" encuentra contratos de MSLI Latam.
+- **Rankings y totales** ("los 10 mayores proveedores"), calculados sobre todos los contratos y no sobre una muestra. El agente aclara cuántos tienen monto publicado.
+- **Personal**, por apellido, nombre, cargo, dependencia o CUIL.
+- **Alertas**, por funcionario, empresa, organismo o CUIT.
+
+Busca primero en el organismo de la ficha. Si no encuentra nada, prueba con los organismos de la jurisdicción de la JGM o con todo el PEN.
+
+A tener en cuenta:
+
 - Hay un límite de mensajes por visitante y por día (variable `CHAT_RATE_LIMIT_DIARIO`, 30 por defecto). Al alcanzarlo, el chat lo avisa y vuelve a funcionar al día siguiente.
+- Si un contrato no tiene razón social publicada, el agente lo dice y muestra el objeto y el número de proceso.
 - El agente sólo conoce lo que el portal publica. Si un contrato no tiene monto informado, el agente tampoco lo sabe.
 - `GET /api/v2/chat/diagnostico` informa qué modelo está activo y la cobertura de datos de cada área.
 
@@ -117,8 +129,10 @@ El reporte de `monitor_contratos` llega después de que corre el Monitor Diario 
 **Nómina de autoridades (Mapa del Estado).** Mapa del Estado está detrás de un desafío de Cloudflare que exige un navegador, así que ningún script puede descargar la nómina, ni desde GitHub ni desde una PC en Argentina. El paso "Scraper nómina APN" del Monitor Diario falla todos los días por esa razón, y el portal conserva la última nómina publicada. La portada muestra la fecha ("Nómina al ..."). Para actualizarla:
 
 1. Abrir en el navegador https://mapadelestado.dyte.gob.ar/back/api/datos.php?db=m&id=9&fi=csv y guardar el archivo CSV.
-2. En GitHub, entrar a la carpeta `nomina/` del repositorio → **Add file → Upload files** → subir el CSV (por ejemplo `nomina_2026-11-03.csv`) → **Commit changes** en `main`.
+2. En GitHub, entrar a la carpeta `nomina/` del repositorio → **Add file → Upload files** → subir el CSV sin cambiarle el nombre (por ejemplo `BIME_estructura_autoridades_APN_20261124.csv`) → **Commit changes** en `main`. Si el nombre y el contenido son iguales a los del último, no hay datos nuevos y no pasa nada.
 3. El workflow **Nómina APN — desde CSV subido** se dispara solo: procesa el CSV más reciente (`scraper_nomina.py --archivo`), regenera los JSON (`generar_json.py` y `corregir_personal.py`) y publica el resultado. En unos minutos la portada muestra la fecha nueva.
+
+Los dos primeros pasos tienen botón en el [informe de actualización del Mapa](https://mapa.ecosistematransparencia.com.ar/informe), en la fila "Nómina de autoridades" de JEFATURA: **Bajar nómina** y **Subir CSV**.
 
 Alternativa sin pasar por la web de GitHub: desde la copia local, en la rama `main` y sin cambios pendientes, ejecutar en PowerShell:
 
@@ -148,7 +162,8 @@ El Scraper Detalle acepta el parámetro `dias`: con `0` reintenta todos los proc
 2. **API:** `GET /api/health` debe responder `"status": "ok"`, con la fecha de la última actualización.
 3. **GitHub Actions:** los workflows de la sección 6.1 deben terminar en verde. El paso de nómina en rojo es esperable (sección 6.3).
 4. **Fuentes:** que los workflows terminen en verde no prueba que haya datos. Si las cifras no cambian durante varios días, abrir el último `reporte_*.xlsx` de `monitor_contratos` y confirmar que tenga las hojas "🚨 Flujo Completo" y "🏆 Adjudicaciones BORA". Desde noviembre de 2026, el log de la reclasificación muestra `⚠️ ... reporte vacío` cuando un reporte no trae adjudicaciones.
-5. **Nómina:** `data/nomina_estado.json` indica la fecha de la última descarga real.
+5. **Nómina:** `data/nomina_estado.json` indica la fecha en que se procesó y, en `fuente`, el archivo usado. La fecha del nombre es la del export de Mapa del Estado, que puede ser varias semanas anterior.
+6. **Ficha de datos:** `GET /api/frescura` indica, para cada dato, la fuente, el período que cubre, la última carga y si está al día. Los contratos se marcan atrasados a los 10 días y la nómina, a los 45. La portada muestra la misma ficha y el Mapa la reúne con la de los demás sitios.
 
 ### 6.5 Problemas conocidos y solución
 
@@ -199,6 +214,8 @@ Después abrir http://localhost:8000/. El servidor sirve las páginas de `src/fr
 | `ANTHROPIC_API_KEY` | Clave del Agente IA. Sin ella el chat responde 503. |
 | `ANTHROPIC_MODEL` | Modelo del Agente IA. |
 | `CHAT_RATE_LIMIT_DIARIO` | Mensajes por visitante y por día (30 por defecto). |
+| `CHAT_V2_REEMPLAZA_V1` | Con `1`, las fichas usan el agente de búsqueda ampliada (sección 5). Requiere el comando de inicio `uvicorn src.api.server_v2:app --host 0.0.0.0 --port 8000`. Con `0`, vuelven al agente anterior. |
+| `CHAT_V2_MAX_TOKENS` | Largo máximo de cada respuesta del agente (1200 por defecto). |
 | `MEACI_API_URL` | API de sanciones internacionales (MEACI). Por defecto, https://meaci.ecosistematransparencia.com.ar |
 
 ### 7.4 Este manual
@@ -225,6 +242,8 @@ La API es de acceso libre para consultas (GET). La documentación interactiva es
 | GET | `/api/grafo`, `/api/v1/grafo/nodos` | Nodos y vínculos del grafo. |
 | GET | `/api/cruce-cuits-bulk?cuits=...` | Consulta hasta 200 CUIT en el registro de sanciones internacionales MEACI. |
 | POST | `/api/v1/chat/{area}` | Agente IA (`area`: jgm, sgp o presidencia). |
+| POST | `/api/v2/chat/{area}` | Agente IA de búsqueda ampliada. Responde igual que v1 cuando `CHAT_V2_REEMPLAZA_V1` es `1`. |
+| GET | `/api/frescura` | Ficha de datos: fuente, período, última carga y estado de cada dato. |
 | GET | `/api/v2/chat/diagnostico` | Modelo activo y cobertura de datos por área. |
 
 Los archivos de datos también se pueden descargar directamente, por ejemplo `/data/meta.json`, `/data/cruces.json` o `/data/contratos_jgm.json`.

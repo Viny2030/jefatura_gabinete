@@ -2,7 +2,7 @@
 
 Contracts, appointed officials and possible conflict-of-interest alerts for the Chief of Cabinet's Office, the General Secretariat of the Presidency and the Office of the President of Argentina.
 
-Manual version: November 2026 · jefatura.ecosistematransparencia.com.ar
+Manual version: December 2026 · jefatura.ecosistematransparencia.com.ar
 
 ## 1. What the Monitor is
 
@@ -20,7 +20,7 @@ All data comes from official public sources. The site requires no registration.
 
 | Page | What it shows |
 |---|---|
-| Home (`index.html`) | Overall totals (positions monitored, procurement processes, awarded amounts, alerts) and one card per body. At the top, the update indicator: processing date, contract date and payroll date. |
+| Home (`index.html`) | Overall totals (positions monitored, procurement processes, awarded amounts, alerts) and one card per body. At the top, the update indicator: processing date, contract date and payroll date. It includes the site's data sheet (section 6.4). |
 | JGM (`jgm.html`) | Chief of Cabinet's Office: chiefs of cabinet by administration, contracts and processes, staff by rank and pay scale, alerts, budget execution (current appropriation, programmes and spending categories) and processes of the bodies under its jurisdiction. |
 | SGP (`sgp.html`) | General Secretariat: contracts and awards, staff, alerts and appointment decrees. |
 | Presidency (`presidencia.html`) | Office of the President: contracts and awards, staff, alerts and SIGEN internal audit reports (SAF 109). |
@@ -78,7 +78,19 @@ Dashed lines are medium- or low-level alerts and solid lines are high-level ones
 
 Each body's page has a chat that answers using that body's published data (contracts, amounts, statuses, staff). It uses an Anthropic Claude model, set on the server with the `ANTHROPIC_MODEL` variable.
 
+What you can ask:
+
+- **Contracts**, by company name, word in the description, CUIT, process number or agency. Accents and capitals do not matter, and "S.A." equals "SA". It also searches the description: "Microsoft" finds contracts of MSLI Latam.
+- **Rankings and totals** ("the 10 largest suppliers"), computed over all contracts and not over a sample. The agent states how many have a published amount.
+- **Staff**, by surname, first name, position, office or CUIL.
+- **Alerts**, by official, company, agency or CUIT.
+
+It searches the page's own body first. If it finds nothing, it tries the bodies under the JGM's jurisdiction or the whole National Executive.
+
+Keep in mind:
+
 - There is a daily message limit per visitor (variable `CHAT_RATE_LIMIT_DIARIO`, 30 by default). Once reached, the chat says so and works again the next day.
+- If a contract has no published company name, the agent says so and shows the description and the process number.
 - The agent only knows what the site publishes. If a contract has no published amount, the agent does not know it either.
 - `GET /api/v2/chat/diagnostico` reports the active model and the data coverage of each area.
 
@@ -117,8 +129,10 @@ The `monitor_contratos` report arrives after the Monitor Diario PEN has run (12:
 **Payroll of officials (Mapa del Estado).** Mapa del Estado sits behind a Cloudflare challenge that requires a browser, so no script can download the payroll, neither from GitHub nor from a PC in Argentina. The "Scraper nómina APN" step of the Monitor Diario fails every day for that reason, and the site keeps the last published payroll. The home page shows its date ("Nómina al ..."). To update it:
 
 1. Open https://mapadelestado.dyte.gob.ar/back/api/datos.php?db=m&id=9&fi=csv in a browser and save the CSV file.
-2. On GitHub, open the repository's `nomina/` folder → **Add file → Upload files** → upload the CSV (for example `nomina_2026-11-03.csv`) → **Commit changes** to `main`.
+2. On GitHub, open the repository's `nomina/` folder → **Add file → Upload files** → upload the CSV without renaming it (for example `BIME_estructura_autoridades_APN_20261124.csv`) → **Commit changes** to `main`. If the name and content match the last one, there is no new data and nothing happens.
 3. The **Nómina APN — desde CSV subido** workflow starts on its own: it processes the most recent CSV (`scraper_nomina.py --archivo`), regenerates the JSON files (`generar_json.py` and `corregir_personal.py`) and publishes the result. Within a few minutes the home page shows the new date.
+
+The first two steps have a button in the [Mapa update report](https://mapa.ecosistematransparencia.com.ar/informe?lang=en), in the "Nómina de autoridades" row of JEFATURA: **Download payroll** and **Upload CSV**.
 
 Alternative without the GitHub website: from the local copy, on the `main` branch with no pending changes, run in PowerShell:
 
@@ -148,7 +162,8 @@ The Scraper Detalle accepts a `dias` parameter: `0` retries every process withou
 2. **API:** `GET /api/health` should answer `"status": "ok"`, with the date of the last update.
 3. **GitHub Actions:** the workflows in section 6.1 should finish green. A red payroll step is expected (section 6.3).
 4. **Sources:** green workflows do not prove there is data. If the figures do not change for several days, open the latest `reporte_*.xlsx` of `monitor_contratos` and check that it has the "🚨 Flujo Completo" and "🏆 Adjudicaciones BORA" sheets. Since November 2026, the reclassification log shows `⚠️ ... reporte vacío` when a report has no awards.
-5. **Payroll:** `data/nomina_estado.json` gives the date of the last real download.
+5. **Payroll:** `data/nomina_estado.json` gives the date it was processed and, under `fuente`, the file used. The date in the file name is that of the Mapa del Estado export, which may be several weeks older.
+6. **Data sheet:** `GET /api/frescura` gives, for each item, the source, the period covered, the last load and whether it is up to date. Contracts are marked late after 10 days and the payroll after 45. The home page shows the same sheet, and the Mapa gathers it with those of the other sites.
 
 ### 6.5 Known problems and solutions
 
@@ -199,6 +214,8 @@ Then open http://localhost:8000/. The server serves the pages in `src/frontend/`
 | `ANTHROPIC_API_KEY` | Key for the AI Agent. Without it the chat answers 503. |
 | `ANTHROPIC_MODEL` | Model used by the AI Agent. |
 | `CHAT_RATE_LIMIT_DIARIO` | Messages per visitor per day (30 by default). |
+| `CHAT_V2_REEMPLAZA_V1` | With `1`, the pages use the extended-search agent (section 5). It requires the start command `uvicorn src.api.server_v2:app --host 0.0.0.0 --port 8000`. With `0`, they go back to the previous agent. |
+| `CHAT_V2_MAX_TOKENS` | Maximum length of each agent answer (1200 by default). |
 | `MEACI_API_URL` | International sanctions API (MEACI). Defaults to https://meaci.ecosistematransparencia.com.ar |
 
 ### 7.4 This manual
@@ -225,6 +242,8 @@ The API is open for queries (GET). Interactive documentation is at `/docs`.
 | GET | `/api/grafo`, `/api/v1/grafo/nodos` | Graph nodes and links. |
 | GET | `/api/cruce-cuits-bulk?cuits=...` | Checks up to 200 CUITs against the MEACI international sanctions registry. |
 | POST | `/api/v1/chat/{area}` | AI Agent (`area`: jgm, sgp or presidencia). |
+| POST | `/api/v2/chat/{area}` | Extended-search AI Agent. Answers the same as v1 when `CHAT_V2_REEMPLAZA_V1` is `1`. |
+| GET | `/api/frescura` | Data sheet: source, period, last load and status of each item. |
 | GET | `/api/v2/chat/diagnostico` | Active model and data coverage by area. |
 
 The data files can also be downloaded directly, for example `/data/meta.json`, `/data/cruces.json` or `/data/contratos_jgm.json`.
