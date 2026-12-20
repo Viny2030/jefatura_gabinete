@@ -1,16 +1,16 @@
 {
-  "generado": "2026-12-20 10:50",
+  "generado": "2026-12-20 10:54",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 821,
-  "total_personal": 1343,
+  "total_personal": 1360,
   "ramas": {
     "jgm": {
       "contratos": 186,
       "contratos_adjudicados": 135,
       "contratos_con_monto": 128,
       "personal": 710,
-      "personal_identificado": 404,
+      "personal_identificado": 406,
       "monto_total": 24798974728.9,
       "monto_usd": 3444660.56,
       "contratos_usd": 5
@@ -20,7 +20,7 @@
       "contratos_adjudicados": 221,
       "contratos_con_monto": 198,
       "personal": 141,
-      "personal_identificado": 121,
+      "personal_identificado": 119,
       "monto_total": 7793268027.43,
       "monto_usd": 7376954.68,
       "contratos_usd": 30
@@ -29,8 +29,8 @@
       "contratos": 363,
       "contratos_adjudicados": 242,
       "contratos_con_monto": 238,
-      "personal": 492,
-      "personal_identificado": 243,
+      "personal": 509,
+      "personal_identificado": 256,
       "monto_total": 15319410944.660002,
       "monto_usd": 525709.0,
       "contratos_usd": 1
@@ -126,7 +126,7 @@
     ]
   },
   "datos_al": {
-    "contratos": "2026-12-20",
+    "contratos": "2026-12-18",
     "personal": "2026-12-20",
     "nomina_regenerada_hoy": true
   }
