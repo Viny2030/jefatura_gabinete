@@ -95,6 +95,7 @@ The site updates itself through GitHub Actions workflows. Each workflow saves it
 | 06:00 (03:00) Monday and Thursday | Scraper Contratos JGM | Downloads from COMPR.AR the processes of JGM, SGP, the Presidency and the bodies under the JGM's jurisdiction. | `contratos_*.csv` |
 | 07:00 (04:00) daily | Tests Diarios | Runs the unit tests and the smoke tests against the live site; emails the result. | — |
 | 10:30 (07:30) Monday | Presupuesto y SIGEN | Updates the JGM's appropriation and execution (Presupuesto Abierto) and the SIGEN reports. | `presupuesto_jgm.json`, `sigen_auditorias.json` |
+| 11:00 (08:00) on Mondays | Nómina APN — extracción automática | Tries to download the payroll from the official addresses and publish it. While Mapa del Estado requires a browser, it changes nothing and the CSV must be uploaded by hand (section 6.3). | `nomina/`, `src/frontend/data/*.json` |
 | When a CSV is uploaded to `nomina/` | Nómina APN — desde CSV subido | Processes the manually downloaded payroll (section 6.3) and regenerates the site's JSON files. | `src/frontend/data/*.json` |
 | 12:00 (09:00) Monday to Friday | Monitor Diario PEN | Reclassifies the `monitor_contratos` reports, tries to download the payroll, generates the site's JSON files and recomputes the staff's derived fields. Emails the result. | `src/frontend/data/*.json` |
 | 13:00 (10:00) on Mondays | Recordatorio — nómina desactualizada | While the payroll is more than 30 days old, sends a weekly email with the steps in section 6.3. | — |

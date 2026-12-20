@@ -24,6 +24,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # con un solo commit, git log ve todos los CSV como recién agregados
 
       - uses: actions/setup-python@v5
         with:
@@ -35,8 +37,8 @@ jobs:
       - name: Elegir el CSV más reciente
         id: csv
         run: |
-          f=$(git log -1 --name-only --format= -- 'nomina/*.csv' | head -1)
-          [ -n "$f" ] && [ -f "$f" ] || f=$(ls -t nomina/*.csv | head -1)
+          f=$(git log -1 --diff-filter=AM --name-only --format= -- 'nomina/*.csv' | sort | tail -1)
+          [ -n "$f" ] && [ -f "$f" ] || f=$(ls nomina/*.csv | sort | tail -1)
           [ -f "$f" ] || { echo "No hay ningún CSV en nomina/"; exit 1; }
           echo "Procesando $f"
           echo "archivo=$f" >> "$GITHUB_OUTPUT"
