@@ -269,7 +269,7 @@ Detalle de todas las conexiones y de cómo se verifican las cifras entre sitios:
 
 ## 10. Autor y contacto
 
-Ph.D. Vicente Humberto Monteverde — Doctor en Ciencias Económicas, investigador en transparencia pública. Autor de la teoría de la Transferencia Regresiva de Ingresos y desarrollador del enfoque XAI aplicado a las contrataciones públicas. Publicaciones en Journal of Financial Crime (Emerald Publishing).
+Ph.D. Vicente Humberto Monteverde — Doctor en Ciencias Económicas, investigador en transparencia pública. Autor de la teoría de la Transferencia Regresiva de Ingresos y desarrollador del algoritmo aplicado a las contrataciones públicas. Publicaciones en Journal of Financial Crime (Emerald Publishing).
 
 - vhmonte@retina.ar · viny01958@gmail.com
 - Código fuente: https://github.com/Viny2030/jefatura_gabinete

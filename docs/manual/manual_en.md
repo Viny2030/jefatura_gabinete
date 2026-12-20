@@ -269,7 +269,7 @@ Every connection in detail, and how figures are cross-checked between sites: [ma
 
 ## 10. Author and contact
 
-Vicente Humberto Monteverde, Ph.D. — Doctor of Economic Sciences, researcher in public transparency. Author of the Regressive Income Transfer theory and developer of the XAI approach applied to public procurement. Published in the Journal of Financial Crime (Emerald Publishing).
+Vicente Humberto Monteverde, Ph.D. — Doctor of Economic Sciences, researcher in public transparency. Author of the Regressive Income Transfer theory and developer of the algorithm applied to public procurement. Published in the Journal of Financial Crime (Emerald Publishing).
 
 - vhmonte@retina.ar · viny01958@gmail.com
 - Source code: https://github.com/Viny2030/jefatura_gabinete
