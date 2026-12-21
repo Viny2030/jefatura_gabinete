@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20 10:54",
+  "generado": "2026-12-21 20:50",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 821,
@@ -37,26 +37,26 @@
     }
   },
   "jgm_ampliada": {
-    "procesos": 1545,
-    "adjudicados": 1021,
+    "procesos": 1549,
+    "adjudicados": 1025,
     "con_monto": 961,
-    "monto_ars": 160500871014.08,
+    "monto_ars": 160500871014.08002,
     "monto_usd": 421790056.08,
     "organismos": [
       {
         "organismo": "205 - Agencia de Administración de Bienes del Estado (AABE)",
-        "procesos": 467,
-        "adjudicados": 230,
+        "procesos": 469,
+        "adjudicados": 231,
         "con_monto": 216,
         "monto_ars": 108814837816.17001,
         "monto_usd": 295438280.14
       },
       {
         "organismo": "106 - Comisión Nacional de Actividades Espaciales (CONAE)",
-        "procesos": 243,
+        "procesos": 244,
         "adjudicados": 178,
         "con_monto": 177,
-        "monto_ars": 8492479721.170001,
+        "monto_ars": 8492479721.17,
         "monto_usd": 5017594.44
       },
       {
@@ -77,8 +77,8 @@
       },
       {
         "organismo": "207 - Ente Nacional de Comunicaciones (ENACOM)",
-        "procesos": 146,
-        "adjudicados": 102,
+        "procesos": 147,
+        "adjudicados": 103,
         "con_monto": 102,
         "monto_ars": 6999602098.5,
         "monto_usd": 104247463.46
@@ -86,7 +86,7 @@
       {
         "organismo": "121 - Banco Nacional de Datos Genéticos",
         "procesos": 80,
-        "adjudicados": 69,
+        "adjudicados": 70,
         "con_monto": 67,
         "monto_ars": 2037583200.55,
         "monto_usd": 0.0
@@ -94,7 +94,7 @@
       {
         "organismo": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)",
         "procesos": 79,
-        "adjudicados": 62,
+        "adjudicados": 63,
         "con_monto": 26,
         "monto_ars": 3690706564.4300003,
         "monto_usd": 555872.16
@@ -128,6 +128,6 @@
   "datos_al": {
     "contratos": "2026-12-18",
     "personal": "2026-12-20",
-    "nomina_regenerada_hoy": true
+    "nomina_regenerada_hoy": false
   }
 }
