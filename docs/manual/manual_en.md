@@ -267,6 +267,15 @@ This site is part of the **Transparency Ecosystem**: eleven monitors that query 
 
 Every connection in detail, and how figures are cross-checked between sites: [mapa.ecosistematransparencia.com.ar/en/manual#conexiones](https://mapa.ecosistematransparencia.com.ar/en/manual#conexiones)
 
+### 🌐 Link with the OECD indicators
+
+The [Argentina and the OECD](https://mapa.ecosistematransparencia.com.ar/ocde?lang=en) page compares Argentina's OECD Public Integrity Indicators with the average of the OECD member countries. This site provides evidence on:
+
+- **Conflict-of-interest prevention for senior officials** (principle 13 · direct link). Analysis of asset declarations and the roster of officials.
+- **Proactive disclosure of datasets** (principle 13 · partial link). They use the data the State publishes and show which are missing or late.
+
+The match is the Mapa's own judgement, not the OECD's. The site provides evidence on practice and does not change the score.
+
 ## 10. Author and contact
 
 Vicente Humberto Monteverde, Ph.D. — Doctor of Economic Sciences, researcher in public transparency. Author of the Regressive Income Transfer theory and developer of the algorithm applied to public procurement. Published in the Journal of Financial Crime (Emerald Publishing).

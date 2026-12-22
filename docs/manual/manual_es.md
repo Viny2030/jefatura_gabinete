@@ -267,6 +267,15 @@ Este sitio es parte del **Ecosistema de Transparencia**: once monitores que se c
 
 Detalle de todas las conexiones y de cómo se verifican las cifras entre sitios: [mapa.ecosistematransparencia.com.ar/manual#conexiones](https://mapa.ecosistematransparencia.com.ar/manual#conexiones)
 
+### 🌐 Relación con los indicadores de la OCDE
+
+La página [Argentina ante la OCDE](https://mapa.ecosistematransparencia.com.ar/ocde) compara los Indicadores de Integridad Pública de la OCDE de Argentina con la media de sus países miembros. Este sitio aporta evidencia sobre:
+
+- **Prevención de conflictos de interés de altos funcionarios** (principio 13 · relación directa). Análisis de declaraciones juradas y nómina de autoridades.
+- **Publicación proactiva de datos** (principio 13 · relación parcial). Usan los datos que el Estado publica y muestran cuáles faltan o se atrasan.
+
+La correspondencia es un criterio del Mapa, no de la OCDE. El sitio aporta evidencia de la práctica y no cambia el puntaje.
+
 ## 10. Autor y contacto
 
 Ph.D. Vicente Humberto Monteverde — Doctor en Ciencias Económicas, investigador en transparencia pública. Autor de la teoría de la Transferencia Regresiva de Ingresos y desarrollador del algoritmo aplicado a las contrataciones públicas. Publicaciones en Journal of Financial Crime (Emerald Publishing).
