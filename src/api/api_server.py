@@ -114,8 +114,55 @@ def _load(nombre: str) -> dict:
                 return json.load(f)
     # Fallback: intentar desde PostgreSQL
     if DATABASE_URL and nombre == "inteligencia.json":
-        return _load_from_db() or {}
+        desde_db = _load_from_db()
+        if desde_db:
+            return desde_db
+    # Los archivos del pipeline viejo ya no se generan: se arman con los datos publicados
+    if nombre == "inteligencia.json":
+        return _inteligencia_publicada()
+    if nombre == "comprar_raw.json":
+        return _contratos_publicados()
     return {}
+
+
+def _inteligencia_publicada() -> dict:
+    """Alertas, grafo y totales a partir de cruces.json."""
+    cruces = _load("cruces.json")
+    lista = _cruces_lista()
+    if not lista:
+        return {}
+    alertas = [{**_alerta_v1(c), "nivel": "ALTA" if str(c.get("nivel", "")).upper() == "ALTO" else
+                ("MEDIA" if str(c.get("nivel", "")).upper() == "MEDIO" else "BAJA"),
+                "tipo_alerta": c.get("tipo") or "Cruce", "funcionario": c.get("funcionario"),
+                "empresa": c.get("empresa"), "cuit": c.get("cuit"), "area": c.get("area")}
+               for c in lista]
+    v1 = get_grafo_v1()
+    return {
+        "meta": {"ultima_actualizacion": cruces.get("generado_en"), "total_alertas": len(alertas),
+                 "alertas_alta": sum(a["nivel"] == "ALTA" for a in alertas),
+                 "alertas_media": sum(a["nivel"] == "MEDIA" for a in alertas)},
+        "alertas": alertas,
+        "grafo": {"nodos": v1["nodes"], "aristas": v1["edges"]},
+    }
+
+
+def _contratos_publicados() -> dict:
+    """Contratos de JGM, SGP y Presidencia tal como los muestra el portal."""
+    contratos = []
+    for area in ("jgm", "sgp", "presidencia"):
+        datos = _load(f"contratos_{area}.json")
+        contratos += [{**c, "area": area} for c in (datos if isinstance(datos, list) else [])]
+    if not contratos:
+        return {}
+    meta = _load("meta.json")
+    return {"contratos": contratos, "meta": {"generado": meta.get("generado")}}
+
+
+def _monto_pesos(c: dict) -> float:
+    """Monto en ARS de un contrato; 0 si está en otra moneda o no se conoce."""
+    if c.get("moneda") not in (None, "", "ARS"):
+        return 0
+    return c.get("monto_estimado") or c.get("monto_adjudicado") or 0
 
 
 def _load_from_db() -> dict | None:
@@ -375,8 +422,8 @@ def get_contratos(
     if tipo:
         contratos = [c for c in contratos if c.get("tipo") == tipo]
     if monto_min:
-        contratos = [c for c in contratos if (c.get("monto_estimado") or 0) >= monto_min]
-    contratos = sorted(contratos, key=lambda x: x.get("monto_estimado") or 0, reverse=True)
+        contratos = [c for c in contratos if _monto_pesos(c) >= monto_min]
+    contratos = sorted(contratos, key=_monto_pesos, reverse=True)
     return {
         "total": len(contratos),
         "contratos": contratos[:limit],
