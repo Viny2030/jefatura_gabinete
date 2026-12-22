@@ -114,7 +114,7 @@ def inline_html(texto: str) -> str:
             out.append(f'<a href="{html.escape(t[2])}" target="_blank">{html.escape(t[1])}</a>')
         else:
             esc = html.escape(t[1])
-            out.append(re.sub(r"(https?://[^\s<]+)", r'<a href="\1" target="_blank">\1</a>', esc))
+            out.append(re.sub(r"(https?://(?!localhost|127\.0\.0\.1)[^\s<]*[^\s<.,;:)])", r'<a href="\1" target="_blank">\1</a>', esc))
     return "".join(out)
 
 

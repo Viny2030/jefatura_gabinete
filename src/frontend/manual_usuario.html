@@ -170,7 +170,7 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn src.api.api_server:app --reload --port 8000</pre>
-<p class="manual-p">Después abrir <a href="http://localhost:8000/." target="_blank">http://localhost:8000/.</a> El servidor sirve las páginas de <code class="inline">src/frontend/</code> y los datos de <code class="inline">src/frontend/data/</code> en <code class="inline">/data</code>.</p>
+<p class="manual-p">Después abrir http://localhost:8000/. El servidor sirve las páginas de <code class="inline">src/frontend/</code> y los datos de <code class="inline">src/frontend/data/</code> en <code class="inline">/data</code>.</p>
 <h3 class="sec-h3">7.2 Tests y cambios</h3>
 <ul class="manual-list"><li><code class="inline">pytest</code> corre todos los tests. <code class="inline">tests/test_live.py</code> necesita conexión, porque prueba el sitio publicado.</li><li>Cada pull request contra <code class="inline">main</code> corre los tests unitarios en GitHub Actions (workflow &quot;Tests en Pull Requests&quot;). No mergear con los tests en rojo.</li><li>Los datos de <code class="inline">src/frontend/data/</code> los escriben los workflows: no editarlos a mano, salvo con los procedimientos de la sección 6.3.</li></ul>
 <h3 class="sec-h3">7.3 Variables de entorno (Railway)</h3>
@@ -277,7 +277,7 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn src.api.api_server:app --reload --port 8000</pre>
-<p class="manual-p">Then open <a href="http://localhost:8000/." target="_blank">http://localhost:8000/.</a> The server serves the pages in <code class="inline">src/frontend/</code> and the data in <code class="inline">src/frontend/data/</code> under <code class="inline">/data</code>.</p>
+<p class="manual-p">Then open http://localhost:8000/. The server serves the pages in <code class="inline">src/frontend/</code> and the data in <code class="inline">src/frontend/data/</code> under <code class="inline">/data</code>.</p>
 <h3 class="sec-h3">7.2 Tests and changes</h3>
 <ul class="manual-list"><li><code class="inline">pytest</code> runs every test. <code class="inline">tests/test_live.py</code> needs a connection, because it tests the live site.</li><li>Every pull request against <code class="inline">main</code> runs the unit tests on GitHub Actions (&quot;Tests en Pull Requests&quot; workflow). Do not merge with failing tests.</li><li>The data in <code class="inline">src/frontend/data/</code> is written by the workflows: do not edit it by hand, except through the procedures in section 6.3.</li></ul>
 <h3 class="sec-h3">7.3 Environment variables (Railway)</h3>
