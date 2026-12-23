@@ -1,8 +1,8 @@
 {
-  "generado_en": "2026-12-22T12:29:00.798125",
-  "total": 18,
+  "generado_en": "2026-12-23T12:03:20.003854",
+  "total": 19,
   "altos": 0,
-  "medios": 18,
+  "medios": 19,
   "monto_total": 196788140.10999998,
   "por_area": {
     "jgm": {
@@ -14,7 +14,7 @@
       "altos": 0
     },
     "presidencia": {
-      "total": 7,
+      "total": 8,
       "altos": 0
     }
   },
@@ -290,6 +290,22 @@
       "fecha": "2026-10-19",
       "link": "https://comprar.gob.ar/BuscarAvanzado.aspx (proceso 392-0011-SPU24)",
       "contratos": 11
+    },
+    {
+      "nivel": "MEDIO",
+      "area": "presidencia",
+      "tipo": "Apellido en razón social — posible vínculo",
+      "funcionario": "FRIAS, Ricardo",
+      "cargo": "Asesor Eclesiástico",
+      "gestion": "Pre-Milei",
+      "empresa": "FRIAS 247 SOCIEDAD ANÓNIMA",
+      "cuit": "30719294924",
+      "organismo": "AGENCIA DE ADMINISTRACIÓN DE BIENES DEL ESTADO",
+      "monto": 0,
+      "monto_fmt": "—",
+      "fecha": "2026-12-23",
+      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422793/20261223",
+      "contratos": 2
     },
     {
       "nivel": "MEDIO",
