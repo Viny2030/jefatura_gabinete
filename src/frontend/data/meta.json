@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22 18:47",
+  "generado": "2026-12-23 18:41",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 821,
@@ -39,16 +39,16 @@
   "jgm_ampliada": {
     "procesos": 1549,
     "adjudicados": 1025,
-    "con_monto": 961,
-    "monto_ars": 160500871014.08002,
+    "con_monto": 965,
+    "monto_ars": 161396003800.32,
     "monto_usd": 421790056.08,
     "organismos": [
       {
         "organismo": "205 - Agencia de Administración de Bienes del Estado (AABE)",
         "procesos": 469,
         "adjudicados": 231,
-        "con_monto": 216,
-        "monto_ars": 108814837816.17001,
+        "con_monto": 217,
+        "monto_ars": 109603790296.17001,
         "monto_usd": 295438280.14
       },
       {
@@ -79,24 +79,24 @@
         "organismo": "207 - Ente Nacional de Comunicaciones (ENACOM)",
         "procesos": 147,
         "adjudicados": 103,
-        "con_monto": 102,
-        "monto_ars": 6999602098.5,
+        "con_monto": 103,
+        "monto_ars": 7019561577.54,
         "monto_usd": 104247463.46
       },
       {
         "organismo": "121 - Banco Nacional de Datos Genéticos",
         "procesos": 80,
         "adjudicados": 70,
-        "con_monto": 67,
-        "monto_ars": 2037583200.55,
+        "con_monto": 68,
+        "monto_ars": 2037695200.55,
         "monto_usd": 0.0
       },
       {
         "organismo": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)",
         "procesos": 79,
         "adjudicados": 63,
-        "con_monto": 26,
-        "monto_ars": 3690706564.4300003,
+        "con_monto": 27,
+        "monto_ars": 3776815391.63,
         "monto_usd": 555872.16
       },
       {
