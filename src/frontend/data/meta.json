@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23 18:41",
+  "generado": "2026-12-24 18:20",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 821,
@@ -37,16 +37,16 @@
     }
   },
   "jgm_ampliada": {
-    "procesos": 1549,
-    "adjudicados": 1025,
+    "procesos": 1553,
+    "adjudicados": 1031,
     "con_monto": 965,
     "monto_ars": 161396003800.32,
     "monto_usd": 421790056.08,
     "organismos": [
       {
         "organismo": "205 - Agencia de Administración de Bienes del Estado (AABE)",
-        "procesos": 469,
-        "adjudicados": 231,
+        "procesos": 472,
+        "adjudicados": 233,
         "con_monto": 217,
         "monto_ars": 109603790296.17001,
         "monto_usd": 295438280.14
@@ -70,7 +70,7 @@
       {
         "organismo": "107 - Administración de Parques Nacionales",
         "procesos": 173,
-        "adjudicados": 127,
+        "adjudicados": 129,
         "con_monto": 125,
         "monto_ars": 8887086419.01,
         "monto_usd": 5199274.25
@@ -94,14 +94,14 @@
       {
         "organismo": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)",
         "procesos": 79,
-        "adjudicados": 63,
+        "adjudicados": 65,
         "con_monto": 27,
         "monto_ars": 3776815391.63,
         "monto_usd": 555872.16
       },
       {
         "organismo": "336 - Secretaría de Innovación, Ciencia y Tecnología",
-        "procesos": 74,
+        "procesos": 75,
         "adjudicados": 50,
         "con_monto": 50,
         "monto_ars": 2318950200.14,

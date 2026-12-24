@@ -1100,7 +1100,7 @@
     "objeto": "Seguro contra incendio y seguro responsabilidad civil Av. Rivadavia y Anexos",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Pendiente Análisis",
+    "estado": "Adjudicado",
     "fecha_apertura": "12/11/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -1202,7 +1202,7 @@
     "objeto": "Servicio de desinfección, desratización y limpieza de tanques",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "19/11/2026 10:00 Hrs.",
     "organismo_saf": "103 - Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
   },
@@ -2358,7 +2358,7 @@
     "objeto": "Servicio de desinfección para el Centro Espacial Teófilo Tabanera - Córdoba",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "04/12/2026 14:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2511,7 +2511,7 @@
     "objeto": "Servicio de traslado de personal crítico del Centro Espacial teófilo Tabanera",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Fracasado",
     "fecha_apertura": "17/11/2026 11:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2783,7 +2783,7 @@
     "objeto": "Provisión de botellones de agua potable de mesa para consumo en ambas sedes de la CONAE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "12/11/2026 11:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -5593,6 +5593,23 @@
     "organismo_saf": "336 - Secretaría de Innovación, Ciencia y Tecnología"
   },
   {
+    "numero_proceso": "142-0002-CDI26",
+    "organismo": "142/000 –Subsecretaria de Gestión Administrativa de Innovación, Ciencia y Tecnología",
+    "proveedor": "SERVICIO DE MANTENIMIENTO, REPARACIÓN Y ACTUALIZACION DE SISTEMA DE DATOS BIOMET",
+    "cuit": "",
+    "tipo_contratacion": "Contratación Directa",
+    "fecha_adjudicacion": "2026-12-23",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "SERVICIO DE MANTENIMIENTO, REPARACIÓN Y ACTUALIZACION DE SISTEMA DE DATOS BIOMETRICOS SDK",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "23/12/2026 10:00 Hrs.",
+    "organismo_saf": "336 - Secretaría de Innovación, Ciencia y Tecnología"
+  },
+  {
     "numero_proceso": "142-0002-LPR23",
     "organismo": "142/000 –Subsecretaria de Gestión Administrativa de Innovación, Ciencia y Tecnología",
     "proveedor": "Servicio de catering para la Dirección Nacional de Desatollo,Tecnológico e Innov",
@@ -8138,7 +8155,7 @@
     "objeto": "Adquisición de motores  para embarcaciones.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "12/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -8342,7 +8359,7 @@
     "objeto": "Adquisición de DOSCIENTOS (200) equipos de telefonía celular rugerizados.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Proceso de Impugnacion",
+    "estado": "Adjudicado",
     "fecha_apertura": "03/12/2026 09:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -10280,7 +10297,7 @@
     "objeto": "SERVICIO DE TELEFONÍA CELULAR MÓVIL Y TRANSFERENCIA DE DATOS",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Adjudicado con doc. contractuales generados",
+    "estado": "Adjudicado",
     "fecha_apertura": "15/09/2026 11:30 Hrs.",
     "organismo_saf": "207 - Ente Nacional de Comunicaciones (ENACOM)"
   },
@@ -10705,7 +10722,7 @@
     "objeto": "MANTENIMIENTO, RECARGA ANUAL Y CONTROL TRIMESTRAL DE LOS EXTINTORES UBICADOS EN LAS SEDES ENACOM",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Publicado",
+    "estado": "En Apertura",
     "fecha_apertura": "21/12/2026 11:30 Hrs.",
     "organismo_saf": "207 - Ente Nacional de Comunicaciones (ENACOM)"
   },
@@ -16842,7 +16859,7 @@
     "objeto": "Concesión de Uso para explotación comercial- Locales calle San Martin N° 652/658 Prov. SAN LUIS",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "19/08/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -17488,7 +17505,7 @@
     "objeto": "Conc. de Uso para explotación comercial inmueble ubicado VILLA MARTELLI",
     "ejercicio": 2026,
     "gestion": "Adorni",
-    "estado": "En apertura segundo sobre",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "09/02/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -17590,7 +17607,7 @@
     "objeto": "servicios de organización, gestión y realización de subastas electrónicas y de intermediación",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "En Evaluacion",
     "fecha_apertura": "15/09/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -18593,7 +18610,7 @@
     "objeto": "Servicio de Enlace Full Internet de 600 Mbps para uso de la AGENCIA.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Pendiente Adjudicaci?n",
+    "estado": "Adjudicado",
     "fecha_apertura": "28/09/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -18916,7 +18933,7 @@
     "objeto": "Adquisición de Artículos de Librería para el uso de la AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "20/11/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21262,7 +21279,7 @@
     "objeto": "VENTA Vehículo ANSES - MARCA: VOLKSWAGEN, MODELO:  VENTO 2.5 SEDAN 4PTAS, AÑO: 2010, DOMINIO: JDG402",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Publicado",
+    "estado": "Desierto",
     "fecha_apertura": "21/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21420,6 +21437,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0062-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Vehículo ANSES - Marca: Volkswagen, Modelo: Vento 2.5 Sedan 4ptas, Año: 2010, Do",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-22",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Vehículo ANSES - Marca: Volkswagen, Modelo: Vento 2.5 Sedan 4ptas, Año: 2010, Dominio: JCV355",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "22/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0064-SPU25",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "CONSULTATIO S.A.",
@@ -21502,6 +21536,23 @@
     "gestion": "Francos",
     "estado": "Dejado Sin Efecto",
     "fecha_apertura": "13/10/2025 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
+    "numero_proceso": "392-0066-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta de vehiculo MARCA: VOLKSGAWEN, MODELO: VENTO 2.5 SEDAN 4 PUERTAS, DOMINIO:",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-22",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta de vehiculo MARCA: VOLKSGAWEN, MODELO: VENTO 2.5 SEDAN 4 PUERTAS, DOMINIO: JBD311, AÑO: 2010",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "22/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
@@ -21687,7 +21738,7 @@
     "objeto": "Venta del Vehiculo MARCA: VOLKSWAGEN, MODELO: VENTO 2.5 SEDAN 4PTAS, AÑO: 2010, DOMINIO: JDG403",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Publicado",
+    "estado": "Desierto",
     "fecha_apertura": "21/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21806,7 +21857,7 @@
     "objeto": "Venta Inmueble calle Teniente General Eustaquio Frías Nº 247/249,CABA.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "21/09/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -22027,7 +22078,7 @@
     "objeto": "Venta Inmueble Avenida Monroe N° 4.595/99 - CIUDAD AUTÓNOMA DE BUENOS AIRES",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Pendiente de Inicio Subasta",
+    "estado": "En Evaluacion",
     "fecha_apertura": "11/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -22301,6 +22352,23 @@
     "gestion": "Adorni",
     "estado": "Dejado Sin Efecto",
     "fecha_apertura": "30/01/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
+    "numero_proceso": "392-0096-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta inmueble - Argerich Nº 5855/59/61/63/65/67/69/71, uf 29 y 1/7 de la UC I -",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-23",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta inmueble - Argerich Nº 5855/59/61/63/65/67/69/71, uf 29 y 1/7 de la UC I - CABA -",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "23/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
@@ -24934,7 +25002,7 @@
     "objeto": "Adquisición de material plástico, descartable y otros insumos para el Laboratorio del BNDG",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "30/10/2026 10:00 Hrs.",
     "organismo_saf": "121 - Banco Nacional de Datos Genéticos"
   },
