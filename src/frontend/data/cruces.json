@@ -1,8 +1,8 @@
 {
-  "generado_en": "2026-12-25T11:59:43.829421",
-  "total": 19,
+  "generado_en": "2026-12-26T11:30:57.531893",
+  "total": 20,
   "altos": 0,
-  "medios": 19,
+  "medios": 20,
   "monto_total": 196788140.10999998,
   "por_area": {
     "jgm": {
@@ -14,7 +14,7 @@
       "altos": 0
     },
     "presidencia": {
-      "total": 8,
+      "total": 9,
       "altos": 0
     }
   },
@@ -306,6 +306,22 @@
       "fecha": "2026-12-23",
       "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422793/20261223",
       "contratos": 2
+    },
+    {
+      "nivel": "MEDIO",
+      "area": "presidencia",
+      "tipo": "Apellido en razón social — posible vínculo",
+      "funcionario": "FRIAS, Ricardo",
+      "cargo": "Asesor Eclesiástico",
+      "gestion": "Pre-Milei",
+      "empresa": "Frias 247 S.A.",
+      "cuit": "30719294924",
+      "organismo": "392/000 - Dirección General de Administración - AABE",
+      "monto": 0,
+      "monto_fmt": "—",
+      "fecha": "2026-12-26",
+      "link": "https://comprar.gob.ar/BuscarAvanzado.aspx (proceso 392-0076-SPU26)",
+      "contratos": 1
     },
     {
       "nivel": "MEDIO",
