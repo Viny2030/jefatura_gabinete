@@ -24,7 +24,7 @@ nav a { color: var(--muted); text-decoration: none; padding: 11px 14px; font-siz
 nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
 nav a:hover { color: var(--text); }
 
-.layout { display: flex; height: calc(100vh - 86px); }
+.layout { display: flex; height: calc(100vh - 145px); min-height: 420px; }
 
 /* Panel izquierdo */
 .sidebar {
@@ -287,7 +287,10 @@ function renderGrafo(nodes, edges) {
     title: n.title ? `${n.label} — ${n.title}` : n.label,
     group: n.grupo,
     color: COLOR_NODE[n.grupo] || COLOR_NODE.funcionario,
-    font: { color: '#e2e8f0', size: 11 },
+    // el nombre va debajo del punto y en oscuro: dentro de un ovalo no se leia
+    shape: 'dot',
+    font: { color: '#1e293b', size: 18 },
+    widthConstraint: { maximum: 190 },
     size: n.grupo === 'funcionario' ? 18 : 14,
   })));
 
@@ -305,11 +308,18 @@ function renderGrafo(nodes, edges) {
   const container = document.getElementById('grafo-canvas');
   network = new vis.Network(container, { nodes: visNodes, edges: visEdges }, {
     physics: {
-      stabilization: { iterations: 150 },
-      barnesHut: { gravitationalConstant: -8000, springLength: 120, damping: 0.3 },
+      stabilization: { iterations: 300 },
+      // son muchos grupos sueltos: sin atraccion al centro se alejan y el
+      // zoom inicial queda tan chico que las etiquetas no se leen
+      barnesHut: { gravitationalConstant: -3000, centralGravity: 0.8, springLength: 110, damping: 0.3, avoidOverlap: 1 },
     },
     interaction: { hover: true, tooltipDelay: 200, navigationButtons: false },
     layout: { improvedLayout: true },
+  });
+
+  network.once('stabilizationIterationsDone', () => {
+    network.setOptions({ physics: false });
+    network.fit();
   });
 
   network.on('click', params => {
