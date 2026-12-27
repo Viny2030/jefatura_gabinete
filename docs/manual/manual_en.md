@@ -250,7 +250,7 @@ The data files can also be downloaded directly, for example `/data/meta.json`, `
 
 ## 9. 🕸️ How this site connects to the rest of the ecosystem
 
-This site is part of the **Transparency Ecosystem**: eleven monitors that query each other. Below, which sites it exchanges data with ("uses →" = takes data from that site; "← used by" = that site takes data from this one) and which official sources feed it. The graph is interactive: click any site to see its profile.
+This site is part of the **Transparency Ecosystem**: twelve monitors that query each other. Below, which sites it exchanges data with ("uses →" = takes data from that site; "← used by" = that site takes data from this one) and which official sources feed it. The graph is interactive: click any site to see its profile.
 
 [Open the full graph ↗](https://mapa.ecosistematransparencia.com.ar/grafo?nodo=jefatura&lang=en)
 

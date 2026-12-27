@@ -250,7 +250,7 @@ Los archivos de datos también se pueden descargar directamente, por ejemplo `/d
 
 ## 9. 🕸️ Relación con los otros sitios del ecosistema
 
-Este sitio es parte del **Ecosistema de Transparencia**: once monitores que se consultan entre sí. Abajo, con qué sitios intercambia datos ("usa →" = toma datos de ese sitio; "← lo usa" = ese sitio toma datos de este) y de qué fuentes oficiales se alimenta. El grafo es interactivo: hacé clic en cualquier sitio para ver su ficha.
+Este sitio es parte del **Ecosistema de Transparencia**: doce monitores que se consultan entre sí. Abajo, con qué sitios intercambia datos ("usa →" = toma datos de ese sitio; "← lo usa" = ese sitio toma datos de este) y de qué fuentes oficiales se alimenta. El grafo es interactivo: hacé clic en cualquier sitio para ver su ficha.
 
 [Abrir el grafo completo ↗](https://mapa.ecosistematransparencia.com.ar/grafo?nodo=jefatura)
 
