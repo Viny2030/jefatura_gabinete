@@ -648,7 +648,8 @@ function chipEscalafon(e) {
 function extractDecretoLink(norma) {
   if (!norma || norma === 'nan') return '—';
   const m = norma.match(/\[([^\]]+)\]\(([^)]+)\)/);
-  if (m) return `<a href="${m[2]}" target="_blank" style="color:var(--accent);font-size:10px">${m[1]}</a>`;
+  if (m && !/^https?:\/\//.test(m[2])) return '<span style="font-size:10px;color:var(--muted)">' + m[1] + '</span>';
+  if (m) return `<a href="${m[2].split(' ')[0]}" target="_blank" style="color:var(--accent);font-size:10px">${m[1]}</a>`;
   return `<span style="font-size:10px;color:var(--muted)">${norma.substring(0,30)}</span>`;
 }
 
@@ -965,17 +966,6 @@ function initCharts() {
     options: { responsive:true, plugins:{ legend:{ position:'right', labels:{ font:{ size:11 } } } } }
   });
 
-  // Alertas resumen
-  document.getElementById('alertas-resumen').innerHTML = [
-    { nivel:'alta',  titulo:'Proveedor único — 84% contratos culturales', monto:'$24M' },
-    { nivel:'media', titulo:'Coincidencia CUIL — funcionario/proveedor SIGEN', monto:'$8.6M' },
-    { nivel:'media', titulo:'Cruce inter-organismos — apellido en Presidencia/JGM', monto:'$3.2M' },
-  ].map(a=>`
-    <div class="alerta-item ${a.nivel}">
-      <div class="atit"><span class="badge-n ${a.nivel}">${a.nivel}</span>${a.titulo}</div>
-      <div class="amet">JGM · ${a.monto}</div>
-    </div>`).join('');
-
   // KPIs conteos por gestión
   ['santilli','adorni','francos','posse'].forEach(k => {
     const n = allC.filter(c => getGestion(c.fecha_adjudicacion) === k).length;
@@ -1143,6 +1133,18 @@ function actualizarArea(area) {
     setKpi('alertas_medio', n(lista.length - altos.length), 'coincidencia de apellido');
     setKpi('alertas_monto', montoC ? fmt(montoC) : '—', 'ARS en contratos alertados');
 
+    var resumen = document.getElementById('alertas-resumen');
+    if (resumen) {
+      resumen.innerHTML = lista.length
+        ? lista.slice().sort(function(a, b){ return (b.monto || 0) - (a.monto || 0); }).slice(0, 3).map(function(c) {
+            var cls = c.nivel === 'ALTO' ? 'alta' : 'media';
+            return '<div class="alerta-item ' + cls + '">'
+              + '<div class="atit"><span class="badge-n ' + cls + '">' + esc(c.nivel) + '</span>' + esc(c.tipo) + '</div>'
+              + '<div class="amet">' + esc(c.empresa) + ' · ' + esc(c.funcionario) + (c.monto ? ' · ' + fmt(c.monto) : '') + '</div></div>';
+          }).join('')
+        : '<div class="amet">Sin cruces detectados para esta área con los criterios actuales.</div>';
+    }
+
     var cont = document.getElementById('cruces-area');
     if (!cont) return;  // JGM tiene su propio render de cruces
     if (!lista.length) {
@@ -1161,12 +1163,14 @@ function actualizarArea(area) {
         + '<span>📋 <strong>' + esc(c.contratos) + '</strong> contrato(s)</span>'
         + (c.monto ? '<span>💰 <strong>' + fmt(c.monto) + '</strong></span>' : '')
         + '<span>Gestión: ' + chipGestion(c.gestion) + '</span>'
-        + (c.link ? '<span><a href="' + esc(c.link) + '" target="_blank" rel="noopener">Ver en BORA ↗</a></span>' : '')
+        + (c.link ? '<span><a href="' + esc(String(c.link).split(' ')[0]) + '" target="_blank" rel="noopener" title="' + esc(c.link) + '">Ver fuente ↗</a></span>' : '')
         + '</div></div>';
     }).join('')
     + '<div style="font-size:11px;color:var(--muted);margin-top:8px">Indicador algorítmico de riesgo (coincidencia de CUIL o apellido). No es una acusación ni determina responsabilidad.</div>';
   }).catch(function() {
     setKpi('alertas', '—', 'cruces no disponibles');
+    var r = document.getElementById('alertas-resumen');
+    if (r) r.innerHTML = '<div class="amet">Alertas no disponibles.</div>';
   });
 }
 </script>
