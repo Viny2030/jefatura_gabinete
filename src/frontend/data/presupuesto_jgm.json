@@ -5,53 +5,53 @@
   "unidad": "millones_ars",
   "totales": {
     "credito_presupuestado": 1263912.4,
-    "credito_vigente": 1530847.4,
-    "credito_comprometido": 1226060.6,
-    "credito_devengado": 1206667.1,
-    "credito_pagado": 1124057.5
+    "credito_vigente": 1527355.5,
+    "credito_comprometido": 1296685.5,
+    "credito_devengado": 1275211.3,
+    "credito_pagado": 1129905.1
   },
-  "pct_ejecucion_devengado": 78.8,
-  "pct_ejecucion_pagado": 73.4,
+  "pct_ejecucion_devengado": 83.5,
+  "pct_ejecucion_pagado": 74.0,
   "por_inciso": [
     {
       "inciso": "Gastos en personal",
       "credito_presupuestado": 755751.2,
       "credito_vigente": 842476.7,
-      "credito_comprometido": 758083.8,
-      "credito_devengado": 753472.5,
-      "credito_pagado": 744722.8
+      "credito_comprometido": 804240.1,
+      "credito_devengado": 792391.6,
+      "credito_pagado": 744724.1
     },
     {
       "inciso": "Servicios no personales",
       "credito_presupuestado": 313765.2,
-      "credito_vigente": 485833.2,
-      "credito_comprometido": 341561.0,
-      "credito_devengado": 329029.9,
-      "credito_pagado": 283460.2
+      "credito_vigente": 482086.3,
+      "credito_comprometido": 364115.8,
+      "credito_devengado": 356253.4,
+      "credito_pagado": 288443.8
     },
     {
       "inciso": "Bienes de uso",
       "credito_presupuestado": 71478.5,
-      "credito_vigente": 109136.9,
-      "credito_comprometido": 68476.8,
-      "credito_devengado": 67608.1,
-      "credito_pagado": 45360.1
+      "credito_vigente": 109144.8,
+      "credito_comprometido": 68781.8,
+      "credito_devengado": 67820.2,
+      "credito_pagado": 46081.9
     },
     {
       "inciso": "Transferencias",
       "credito_presupuestado": 100784.5,
       "credito_vigente": 77180.4,
-      "credito_comprometido": 45475.2,
-      "credito_devengado": 45424.6,
-      "credito_pagado": 40121.6
+      "credito_comprometido": 46938.5,
+      "credito_devengado": 46937.9,
+      "credito_pagado": 40147.3
     },
     {
       "inciso": "Bienes de consumo",
       "credito_presupuestado": 20929.0,
-      "credito_vigente": 15820.1,
-      "credito_comprometido": 12383.2,
-      "credito_devengado": 11051.3,
-      "credito_pagado": 10312.1
+      "credito_vigente": 16066.9,
+      "credito_comprometido": 12528.7,
+      "credito_devengado": 11727.6,
+      "credito_pagado": 10427.3
     },
     {
       "inciso": "Incremento de activos financieros",
@@ -69,8 +69,8 @@
       "servicio": "Consejo Nacional de Investigaciones Científicas y Técnicas",
       "credito_presupuestado": 567035.6,
       "credito_vigente": 657498.6,
-      "credito_comprometido": 594923.7,
-      "credito_devengado": 594882.2,
+      "credito_comprometido": 645326.2,
+      "credito_devengado": 645284.7,
       "credito_pagado": 594426.6
     },
     {
@@ -78,10 +78,10 @@
       "programa": "Actividades Centrales",
       "servicio": "Ente Nacional de Comunicaciones",
       "credito_presupuestado": 169632.0,
-      "credito_vigente": 206421.4,
-      "credito_comprometido": 172602.1,
-      "credito_devengado": 165245.0,
-      "credito_pagado": 159625.6
+      "credito_vigente": 202719.4,
+      "credito_comprometido": 181344.0,
+      "credito_devengado": 174608.3,
+      "credito_pagado": 162525.8
     },
     {
       "programa_id": "16",
@@ -89,9 +89,9 @@
       "servicio": "Comisión Nacional de Actividades Espaciales",
       "credito_presupuestado": 26947.6,
       "credito_vigente": 165839.6,
-      "credito_comprometido": 80148.1,
-      "credito_devengado": 78904.0,
-      "credito_pagado": 54924.9
+      "credito_comprometido": 82071.0,
+      "credito_devengado": 81291.3,
+      "credito_pagado": 55028.9
     },
     {
       "programa_id": "26",
@@ -100,18 +100,18 @@
       "credito_presupuestado": 49066.0,
       "credito_vigente": 71303.3,
       "credito_comprometido": 56176.5,
-      "credito_devengado": 55539.8,
-      "credito_pagado": 23511.6
+      "credito_devengado": 55624.3,
+      "credito_pagado": 24376.3
     },
     {
       "programa_id": "17",
       "programa": "Conservacion y Administracion de Areas Naturales Protegidas",
       "servicio": "Administración de Parques Nacionales",
       "credito_presupuestado": 71022.6,
-      "credito_vigente": 69015.2,
-      "credito_comprometido": 64322.1,
-      "credito_devengado": 60825.0,
-      "credito_pagado": 56492.4
+      "credito_vigente": 69277.0,
+      "credito_comprometido": 65776.7,
+      "credito_devengado": 61755.7,
+      "credito_pagado": 57409.5
     },
     {
       "programa_id": "18",
@@ -119,9 +119,9 @@
       "servicio": "Consejo Nacional de Investigaciones Científicas y Técnicas",
       "credito_presupuestado": 43758.9,
       "credito_vigente": 52205.6,
-      "credito_comprometido": 47915.2,
-      "credito_devengado": 47864.3,
-      "credito_pagado": 44768.6
+      "credito_comprometido": 49155.5,
+      "credito_devengado": 49154.6,
+      "credito_pagado": 44794.8
     },
     {
       "programa_id": "44",
@@ -129,8 +129,8 @@
       "servicio": "Agencia Nacional de Promoción de la Investigación, el Desarrollo Tecnológico y la Innovación",
       "credito_presupuestado": 29289.0,
       "credito_vigente": 29843.2,
-      "credito_comprometido": 14374.7,
-      "credito_devengado": 13322.3,
+      "credito_comprometido": 16564.6,
+      "credito_devengado": 16003.7,
       "credito_pagado": 12963.8
     },
     {
@@ -140,8 +140,8 @@
       "credito_presupuestado": 22665.4,
       "credito_vigente": 27754.6,
       "credito_comprometido": 16927.9,
-      "credito_devengado": 16819.4,
-      "credito_pagado": 14334.8
+      "credito_devengado": 16899.3,
+      "credito_pagado": 14586.6
     },
     {
       "programa_id": "80",
@@ -149,7 +149,7 @@
       "servicio": "Secretaría de Turismo y Ambiente",
       "credito_presupuestado": 23022.9,
       "credito_vigente": 22976.5,
-      "credito_comprometido": 7818.9,
+      "credito_comprometido": 8267.7,
       "credito_devengado": 7780.1,
       "credito_pagado": 5967.4
     },
@@ -159,9 +159,9 @@
       "servicio": "Agencia de Administración de Bienes del Estado",
       "credito_presupuestado": 16017.6,
       "credito_vigente": 22870.4,
-      "credito_comprometido": 20826.1,
-      "credito_devengado": 20750.6,
-      "credito_pagado": 19387.1
+      "credito_comprometido": 21517.5,
+      "credito_devengado": 21457.7,
+      "credito_pagado": 19391.6
     },
     {
       "programa_id": "50",
@@ -170,8 +170,8 @@
       "credito_presupuestado": 31989.1,
       "credito_vigente": 18912.8,
       "credito_comprometido": 16421.4,
-      "credito_devengado": 16066.5,
-      "credito_pagado": 15224.4
+      "credito_devengado": 16074.9,
+      "credito_pagado": 15225.8
     },
     {
       "programa_id": "16",
@@ -179,9 +179,9 @@
       "servicio": "Secretaría de Comunicación y Prensa",
       "credito_presupuestado": 30715.7,
       "credito_vigente": 14544.9,
-      "credito_comprometido": 9301.0,
-      "credito_devengado": 9010.6,
-      "credito_pagado": 8744.2
+      "credito_comprometido": 9742.2,
+      "credito_devengado": 9102.0,
+      "credito_pagado": 8772.2
     },
     {
       "programa_id": "16",
@@ -189,9 +189,9 @@
       "servicio": "Instituto Nacional de Promoción Turística",
       "credito_presupuestado": 13851.0,
       "credito_vigente": 13778.4,
-      "credito_comprometido": 12146.5,
-      "credito_devengado": 11007.9,
-      "credito_pagado": 10201.6
+      "credito_comprometido": 12287.0,
+      "credito_devengado": 11098.8,
+      "credito_pagado": 10536.8
     },
     {
       "programa_id": "83",
@@ -199,8 +199,8 @@
       "servicio": "Secretaría de Turismo y Ambiente",
       "credito_presupuestado": 11799.4,
       "credito_vigente": 13518.4,
-      "credito_comprometido": 4494.3,
-      "credito_devengado": 4462.1,
+      "credito_comprometido": 4863.3,
+      "credito_devengado": 4430.5,
       "credito_pagado": 4279.7
     },
     {
@@ -209,15 +209,15 @@
       "servicio": "Ente Nacional de Comunicaciones",
       "credito_presupuestado": 15349.1,
       "credito_vigente": 13358.7,
-      "credito_comprometido": 12678.0,
-      "credito_devengado": 12248.6,
-      "credito_pagado": 11530.3
+      "credito_comprometido": 12730.0,
+      "credito_devengado": 12301.6,
+      "credito_pagado": 11542.2
     }
   ],
   "fuente": "Presupuesto Abierto — Dirección General de Sistemas de Información Financiera (MECON)",
   "fuente_url": "https://www.presupuestoabierto.gob.ar",
   "dataset_url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-anual-2026.zip",
-  "fecha_actualizacion_fuente": "Última actualización del ejercicio 2026: 18 Diciembre 2026.",
-  "generado": "2026-12-21T19:52:41",
+  "fecha_actualizacion_fuente": "Última actualización del ejercicio 2026: 22 Diciembre 2026.",
+  "generado": "2026-12-28T20:57:16",
   "nota": "Créditos presupuestarios y ejecución acumulada del ejercicio 2026 en millones de pesos corrientes, tal como los publica el Ministerio de Economía. La ejecución (% devengado / % pagado) es acumulada desde el inicio del ejercicio, no del mes en curso."
 }
