@@ -24,7 +24,7 @@ nav a { color: var(--muted); text-decoration: none; padding: 11px 14px; font-siz
 nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
 nav a:hover { color: var(--text); }
 
-.layout { display: flex; height: calc(100vh - 145px); min-height: 420px; }
+.layout { display: flex; min-height: 420px; }
 
 /* Panel izquierdo */
 .sidebar {
@@ -66,7 +66,7 @@ nav a:hover { color: var(--text); }
 .detalle strong { color: var(--text); }
 
 /* Canvas grafo */
-#grafo-canvas { flex: 1; background: var(--bg); }
+#grafo-canvas { flex: 1; min-width: 0; height: calc(100vh - 145px); min-height: 420px; background: var(--bg); }
 
 .loading-overlay {
   position: absolute; top: 0; left: 280px; right: 0; bottom: 0;
@@ -108,6 +108,13 @@ nav a:hover { color: var(--text); }
 .lang-sw button { background: transparent; border: 1px solid rgba(255,255,255,.35); color: #fff; border-radius: 5px; padding: 3px 9px; font-size: 11px; cursor: pointer; }
 .lang-sw button.activo { background: #fff; color: #1e293b; }
 .nota-apellido { font-size: 11px; color: var(--muted); line-height: 1.5; margin-top: 6px; }
+  @media (max-width: 760px) {
+    .layout { flex-direction: column; min-height: 0; }
+    #grafo-canvas { order: -1; flex: none; height: 70vh; }
+    .sidebar { width: 100%; min-width: 0; border-right: 0; border-top: 1px solid var(--border); }
+    .loading-overlay { left: 0; }
+    nav { padding: 0 8px; }
+  }
 </style>
 </head>
 <body>
@@ -283,15 +290,14 @@ async function iniciarGrafo() {
 function renderGrafo(nodes, edges) {
   const visNodes = new vis.DataSet(nodes.map(n => ({
     id: n.id,
-    label: n.label,
+    label: partir(n.label, 18, 4),
     title: n.title ? `${n.label} — ${n.title}` : n.label,
     group: n.grupo,
     color: COLOR_NODE[n.grupo] || COLOR_NODE.funcionario,
     // el nombre va debajo del punto y en oscuro: dentro de un ovalo no se leia
     shape: 'dot',
-    font: { color: '#1e293b', size: 18 },
-    widthConstraint: { maximum: 190 },
-    size: n.grupo === 'funcionario' ? 18 : 14,
+    font: { color: '#1e293b', size: 11 },
+    size: n.grupo === 'funcionario' ? 11 : 8,
   })));
 
   const visEdges = new vis.DataSet(edges.map((e, i) => ({
@@ -315,11 +321,12 @@ function renderGrafo(nodes, edges) {
     },
     interaction: { hover: true, tooltipDelay: 200, navigationButtons: false },
     layout: { improvedLayout: true },
+    edges: { smooth: false },
   });
 
   network.once('stabilizationIterationsDone', () => {
     network.setOptions({ physics: false });
-    network.fit();
+    acomodarRotulos(network, container);
   });
 
   network.on('click', params => {
@@ -414,6 +421,62 @@ iniciarGrafo();
   };
   document.addEventListener("keydown", function(e){ if(e.key==="Escape") cerrarDonacion(); });
 })();
+
+// Con todo el grafo a la vista la letra quedaba tan chica que no se dibujaba. Se trabaja a escala 1
+// y se separan los nodos hasta que ningún nombre pise a otro; el recuadro crece si hace falta.
+function acomodarRotulos(red, cont) {
+  const datos = red.body.data.nodes, pos = red.getPositions();
+  const lapiz = document.createElement('canvas').getContext('2d');
+  const cajas = datos.get().map(n => {
+    const px = (n.font && n.font.size) || 11, lineas = String(n.label).split('\n');
+    lapiz.font = `${px}px arial`;
+    const texto = lineas.length * (px + 2), punto = 2 * (n.size || 9);
+    return {id: n.id, x: pos[n.id].x, y: pos[n.id].y, baja: texto / 2,
+            w: Math.max(punto, ...lineas.map(l => lapiz.measureText(l).width)) + 6, h: punto + texto + 4};
+  });
+  cont.dataset.base = cont.dataset.base || cont.clientHeight;
+  const ancho = cont.clientWidth;
+  const area = cajas.reduce((s, c) => s + c.w * c.h, 0);
+  const alto = Math.round(Math.min(Math.max(+cont.dataset.base, area * 2.1 / ancho), 3200));
+  cont.style.height = alto + 'px';
+  red.setSize('100%', alto + 'px');
+  for (const [eje, lado, m] of [['x', ancho, 'w'], ['y', alto, 'h']]) {
+    const min = Math.min(...cajas.map(c => c[eje])), max = Math.max(...cajas.map(c => c[eje]));
+    const margen = Math.max(...cajas.map(c => c[m])) / 2 + 14;
+    cajas.forEach(c => { c[eje] = margen + (c[eje] - min) / ((max - min) || 1) * (lado - 2 * margen) - lado / 2; });
+  }
+  cajas.forEach(c => { c.y += c.baja; });
+  const dentro = (v, lado, t) => Math.max(t / 2 - lado / 2, Math.min(lado / 2 - t / 2, v));
+  for (let vuelta = 0; vuelta < 800; vuelta++) {
+    let choques = 0;
+    for (let i = 0; i < cajas.length; i++) for (let j = i + 1; j < cajas.length; j++) {
+      const a = cajas[i], b = cajas[j];
+      const sx = (a.w + b.w) / 2 - Math.abs(a.x - b.x), sy = (a.h + b.h) / 2 - Math.abs(a.y - b.y);
+      if (sx <= 0 || sy <= 0) continue;
+      choques++;
+      if (sx / (a.w + b.w) < sy / (a.h + b.h)) { const d = (a.x < b.x ? -1 : 1) * (sx / 2 + .5); a.x += d; b.x -= d; }
+      else { const d = (a.y < b.y ? -1 : 1) * (sy / 2 + .5); a.y += d; b.y -= d; }
+    }
+    cajas.forEach(c => { c.x = dentro(c.x, ancho, c.w); c.y = dentro(c.y, alto, c.h); });
+    if (!choques) break;
+  }
+  cajas.forEach(c => red.moveNode(c.id, c.x, c.y - c.baja));
+  red.moveTo({position: {x: 0, y: 0}, scale: 1});
+  // Más alto que la pantalla: el dedo y la rueda tienen que seguir moviendo la página.
+  if (alto > window.innerHeight * .8) {
+    red.setOptions({interaction: {dragView: false, zoomView: false}});
+    cont.querySelectorAll('canvas, .vis-network').forEach(e => { e.style.touchAction = 'pan-y'; });
+  }
+}
+
+function partir(texto, ancho = 22, maximo = 2) {
+  const lineas = [''];
+  for (const p of String(texto).split(' ')) {
+    const l = lineas[lineas.length - 1];
+    if (l && (l + ' ' + p).length > ancho) lineas.push(p); else lineas[lineas.length - 1] = l ? l + ' ' + p : p;
+  }
+  return lineas.length > maximo ? lineas.slice(0, maximo).join('\n') + '…' : lineas.join('\n');
+}
 </script>
 </body>
 </html>
