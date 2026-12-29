@@ -69,7 +69,7 @@ CHAT_RATE_LIMIT_DIA = int(os.getenv("CHAT_RATE_LIMIT_DIARIO", "30"))  # mensajes
 
 app = FastAPI(
     title="Monitor Anticorrupción JGM — API",
-    description="Datos de alertas por coincidencia de apellido, conflictos societarios y desvíos de flujo de fondos",
+    description="Datos de alertas por coincidencia de CUIL, conflictos societarios y desvíos de flujo de fondos",
     version="1.0.0"
 )
 
@@ -115,7 +115,8 @@ def _load(nombre: str) -> dict:
     # Fallback: intentar desde PostgreSQL
     if DATABASE_URL and nombre == "inteligencia.json":
         desde_db = _load_from_db()
-        if desde_db:
+        # Una foto vieja con coincidencias de apellido se descarta entera
+        if desde_db and not any(_solo_apellido(a) for a in desde_db.get("alertas", [])):
             return desde_db
     # Los archivos del pipeline viejo ya no se generan: se arman con los datos publicados
     if nombre == "inteligencia.json":
@@ -129,7 +130,7 @@ def _inteligencia_publicada() -> dict:
     """Alertas, grafo y totales a partir de cruces.json."""
     cruces = _load("cruces.json")
     lista = _cruces_lista()
-    if not lista:
+    if not cruces and not lista:
         return {}
     alertas = [{**_alerta_v1(c), "nivel": "ALTA" if str(c.get("nivel", "")).upper() == "ALTO" else
                 ("MEDIA" if str(c.get("nivel", "")).upper() == "MEDIO" else "BAJA"),
@@ -469,11 +470,16 @@ def get_resumen():
 _NIVEL_V1 = {"ALTO": "alta", "MEDIO": "media", "BAJO": "baja"}
 
 
+def _solo_apellido(c: dict) -> bool:
+    """Coincidencia solo de apellido: no se muestra (ver armar_resultado)."""
+    return "APELLIDO" in str(c.get("tipo") or c.get("tipo_alerta") or "").upper()
+
+
 def _cruces_lista() -> list[dict]:
     data = _load("cruces.json")
     if isinstance(data, dict):
-        return data.get("cruces", []) or []
-    return data if isinstance(data, list) else []
+        data = data.get("cruces")
+    return [c for c in data if not _solo_apellido(c)] if isinstance(data, list) else []
 
 
 def _tipo_v1(tipo: str) -> str:
@@ -615,9 +621,7 @@ def _tool_buscar_cruces(apellido: str = None, limit: int = 10) -> list[dict]:
     """Busca en cruces.json (generado por scripts/generar_cruces_pen.py).
     Es un cruce a nivel de todo el monitor, no solo del área actual —
     el agente debe aclararlo si el organismo del resultado no coincide."""
-    data = _load("cruces.json")
-    cruces = data.get("cruces", []) if isinstance(data, dict) else (data if isinstance(data, list) else [])
-    out = cruces
+    out = _cruces_lista()
     if apellido:
         a = apellido.lower()
         out = [c for c in out if a in str(c.get("funcionario", c.get("apellido", ""))).lower()]
@@ -650,7 +654,7 @@ TOOLS_SCHEMA = [
     },
     {
         "name": "buscar_cruces",
-        "description": "Busca alertas de cruce (funcionario que también es proveedor, o apellido coincidente) en todo el monitor, filtrando opcionalmente por apellido.",
+        "description": "Busca alertas de cruce (funcionario que también es proveedor, o proveedor multi-organismo) en todo el monitor, filtrando opcionalmente por apellido.",
         "input_schema": {
             "type": "object",
             "properties": {
@@ -666,7 +670,7 @@ Reglas estrictas:
 - Respondé siempre en español, de forma breve y concreta.
 - SOLO podés afirmar datos que hayan sido devueltos por las tools (buscar_contratos, buscar_personal, buscar_cruces). Nunca inventes montos, nombres, CUITs ni fechas.
 - Si una búsqueda no devuelve resultados, decilo explícitamente ("no encontré coincidencias") en vez de sugerir que sí hay algo.
-- Cuando menciones una alerta de cruce, aclará que es un indicador algorítmico de riesgo (coincidencia de CUIL/apellido), no una acusación ni una determinación de responsabilidad.
+- Cuando menciones una alerta de cruce, aclará que es un indicador algorítmico de riesgo (coincidencia de CUIL o proveedor multi-organismo), no una acusación ni una determinación de responsabilidad.
 - Si te preguntan algo fuera de contratos/personal/cruces de este portal, decí que no es tu función y sugerí de qué se puede hablar.
 - No des consejos legales ni políticos; ceñite a describir los datos públicos."""
 

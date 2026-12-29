@@ -337,7 +337,8 @@ def tool_buscar_personal(area: str, texto: str = None, cuil: str = None,
 
 def tool_buscar_cruces(area: str, texto: str = None, solo_esta_area: bool = False,
                        nivel: str = None, limite: int = 15) -> dict:
-    out = _lista(cargar("cruces.json"))
+    # Las coincidencias solo de apellido no se muestran: un homónimo quedaría señalado
+    out = [c for c in _lista(cargar("cruces.json")) if "APELLIDO" not in str(c.get("tipo") or "").upper()]
     if solo_esta_area:
         out = [c for c in out if (c.get("area") or "") == area]
     if nivel:
@@ -354,7 +355,7 @@ def tool_buscar_cruces(area: str, texto: str = None, solo_esta_area: bool = Fals
     items = [{k: c.get(k) for k in campos if c.get(k) not in (None, "")} for c in out]
     limite = max(1, min(int(limite or 15), 40))
     return empaquetar(items[:limite], len(out), {
-        "nota": "Indicador algorítmico de riesgo (coincidencia de CUIL/apellido), no una acusación."})
+        "nota": "Indicador algorítmico de riesgo (coincidencia de CUIL o proveedor multi-organismo), no una acusación."})
 
 
 _ALCANCE_PROP = {"type": "string", "enum": list(ALCANCES),

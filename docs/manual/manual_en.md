@@ -14,7 +14,7 @@ The PEN Transparency Monitor is a website that brings together, in one place and
 
 All data comes from official public sources. The site requires no registration.
 
-> **Important:** alerts are algorithmic risk indicators, not accusations. A surname shared by an official and a supplier may be a coincidence. The Monitor points out patterns worth reviewing; it does not establish responsibility.
+> **Important:** alerts are algorithmic risk indicators, not accusations. A surname shared by an official and a supplier may be a coincidence, so it is not published. The Monitor points out patterns worth reviewing; it does not establish responsibility.
 
 ## 2. Site pages
 
@@ -47,10 +47,9 @@ Alerts are generated every night by `scripts/generar_cruces_pen.py`, which cross
 | Level | Check | When it fires |
 |---|---|---|
 | High | CUIL equals CUIT | An official's CUIL (personal tax ID) is identical to an awarded supplier's CUIT: the same person is both official and supplier. |
-| Medium | Surname in company name | The official's surname appears in the supplier's name. |
 | Medium | Multi-body supplier | The same CUIT has contracts with the JGM and with at least one other PEN body. |
 
-To reduce false positives, the surname check:
+**Surname matches** are not published. A surname appearing in a company name is not enough to link a person, and a namesake would be exposed. The site only reports how many remain unconfirmed. To count them, the check:
 
 - Ignores surnames shorter than 4 letters and a list of surnames that are very common in Argentina (González, Rodríguez, Pérez, etc.) or are also first names (Martín, Daniel, Lorenzo, etc.).
 - When the supplier is an individual (CUIT starting with 20, 23, 24 or 27), requires the surname to be at the beginning or end of the name, not in the middle, where it is usually a middle name.
@@ -69,7 +68,6 @@ The **Grafo (Graph)** page (`grafos_nodos.html`) draws the same alerts as a netw
 
 Lines show the type of check:
 
-- **Surname match** (red): the official's surname appears in the supplier's name, after the filters described above. It is a signal worth reviewing and **does not prove kinship**. Until November 2026 the graph labelled it "kinship"; this was corrected because the check only compares text.
 - **Corporate link** (orange) and **flow of funds** (purple), when the matching engine detects them.
 
 Dashed lines are medium- or low-level alerts and solid lines are high-level ones. The filters select the link type and level, and the search box finds a node by name or CUIT. The **ES / EN** button in the header switches the page language; `grafos_nodos.html?lang=en` opens it in English.

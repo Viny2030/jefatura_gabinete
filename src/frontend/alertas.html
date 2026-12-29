@@ -167,7 +167,6 @@ main { padding: 24px; max-width: 1200px; margin: 0 auto; }
     </select>
     <select id="f-tipo" onchange="cargar()">
       <option value="">Todos los tipos</option>
-      <option value="apellido">Apellido coincidente</option>
       <option value="societario">CUIL/CUIT coincidente</option>
       <option value="concentracion">Proveedor multi-organismo</option>
     </select>
@@ -175,6 +174,8 @@ main { padding: 24px; max-width: 1200px; margin: 0 auto; }
     <button class="btn-ghost" onclick="resetFiltros()">Limpiar</button>
     <span class="total-label" id="total-label"></span>
   </div>
+
+  <p style="color:var(--muted);font-size:12px;margin-bottom:12px">Las coincidencias solo de apellido no se muestran: un apellido en una razón social no alcanza para vincular a una persona.</p>
 
   <!-- Lista -->
   <div id="alertas-container">
