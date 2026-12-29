@@ -145,17 +145,15 @@ nav a:hover { color: var(--text); }
     <div class="leyenda-item"><div class="dot funcionario"></div> <span data-i18n="ley_funcionario">Funcionario</span></div>
     <div class="leyenda-item"><div class="dot proveedor"></div> <span data-i18n="ley_proveedor">Proveedor del Estado</span></div>
     <div style="margin-top:10px"></div>
-    <div class="leyenda-item"><div class="linea apellido"></div> <span data-i18n="ley_apellido">Coincidencia de apellido</span></div>
     <div class="leyenda-item"><div class="linea societario"></div> <span data-i18n="ley_societario">Vínculo societario</span></div>
     <div class="leyenda-item"><div class="linea fondos"></div> <span data-i18n="ley_fondos">Flujo de fondos</span></div>
-    <p class="nota-apellido" data-i18n="nota_apellido">Coincidencia de apellido: el apellido del funcionario aparece en el nombre del proveedor. Es una señal para revisar, no prueba parentesco. Se descartan los apellidos muy comunes, los que también son nombres de pila y los homenajes en nombres de instituciones.</p>
+    <p class="nota-apellido" data-i18n="nota_apellido">Las coincidencias solo de apellido no se muestran: un apellido en una razón social no alcanza para vincular a una persona.</p>
 
     <div class="filtros-grafo">
       <h2 style="margin-top:16px" data-i18n="filtros">Filtros</h2>
       <label data-i18n="f_tipo">Tipo de vínculo</label>
       <select id="f-tipo" onchange="filtrarGrafo()">
         <option value="" data-i18n="todos">Todos</option>
-        <option value="apellido" data-i18n="op_apellido">Coincidencia de apellido</option>
         <option value="societario" data-i18n="op_societario">Societario</option>
         <option value="fondos" data-i18n="op_fondos">Fondos</option>
       </select>
@@ -204,7 +202,7 @@ const TXT = {
     aviso: '<strong style="color:#e2e8f0">Aviso:</strong> Esta herramienta es de carácter experimental y académico. Los datos provienen de fuentes públicas oficiales del Estado argentino. Los resultados son indicadores algorítmicos de riesgo — no implican juicio de valor, acusación ni determinación de responsabilidad sobre ninguna empresa, organismo o persona. El objetivo es promover la transparencia y el debate informado sobre el gasto público.',
     leyenda: 'Leyenda', ley_funcionario: 'Funcionario', ley_proveedor: 'Proveedor del Estado',
     ley_apellido: 'Coincidencia de apellido', ley_societario: 'Vínculo societario', ley_fondos: 'Flujo de fondos',
-    nota_apellido: 'Coincidencia de apellido: el apellido del funcionario aparece en el nombre del proveedor. Es una señal para revisar, no prueba parentesco. Se descartan los apellidos muy comunes, los que también son nombres de pila y los homenajes en nombres de instituciones.',
+    nota_apellido: 'Las coincidencias solo de apellido no se muestran: un apellido en una razón social no alcanza para vincular a una persona.',
     filtros: 'Filtros', f_tipo: 'Tipo de vínculo', todos: 'Todos', op_apellido: 'Coincidencia de apellido',
     op_societario: 'Societario', op_fondos: 'Fondos', f_nivel: 'Nivel de alerta', alta: 'Alta', media: 'Media', baja: 'Baja',
     f_buscar: 'Buscar nodo', ph_buscar: 'Nombre o CUIT…', estadisticas: 'Estadísticas', nodos: 'Nodos',
@@ -220,7 +218,7 @@ const TXT = {
     aviso: '<strong style="color:#e2e8f0">Notice:</strong> This is an experimental, academic tool. The data comes from official public sources of the Argentine State. The results are algorithmic risk indicators — they do not imply any value judgement, accusation or finding of responsibility about any company, agency or person. The goal is to promote transparency and informed debate on public spending.',
     leyenda: 'Legend', ley_funcionario: 'Official', ley_proveedor: 'Government supplier',
     ley_apellido: 'Surname match', ley_societario: 'Corporate link', ley_fondos: 'Flow of funds',
-    nota_apellido: 'Surname match: the official\'s surname appears in the supplier\'s name. It is a signal worth reviewing, not proof of kinship. Very common surnames, surnames that are also first names, and tributes in institution names are excluded.',
+    nota_apellido: 'Surname-only matches are not shown: a surname in a company name is not enough to link a person.',
     filtros: 'Filters', f_tipo: 'Link type', todos: 'All', op_apellido: 'Surname match',
     op_societario: 'Corporate', op_fondos: 'Funds', f_nivel: 'Alert level', alta: 'High', media: 'Medium', baja: 'Low',
     f_buscar: 'Find a node', ph_buscar: 'Name or CUIT…', estadisticas: 'Statistics', nodos: 'Nodes',

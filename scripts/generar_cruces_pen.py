@@ -6,7 +6,8 @@ Cruza funcionarios JGM con proveedores del PEN (monitor_contratos + gob_bo_compr
 
 NIVELES:
   Nivel 1 — CUIL funcionario == CUIT proveedor              → ALTO
-  Nivel 2 — Apellido funcionario en razón social proveedor  → MEDIO
+  Nivel 2 — Apellido funcionario en razón social proveedor  → solo se cuenta
+             (un homónimo quedaría señalado: no se publican nombres)
   Nivel 3 — Proveedor cobra en JGM y en otro organismo PEN  → MEDIO
 
 OUTPUT: src/frontend/data/cruces.json
@@ -441,6 +442,26 @@ def nivel3(contratos):
     return cruces
 
 
+# ── Resultado publicable ──────────────────────────────────────────────────────
+def armar_resultado(cruces_n1, cruces_n2, cruces_n3):
+    """Arma cruces.json. De las coincidencias solo de apellido (nivel 2) se
+    publica la cantidad y ningún dato que identifique a nadie."""
+    todos = cruces_n1 + cruces_n3
+    todos.sort(key=lambda x: (0 if x["nivel"] == "ALTO" else 1, -x["monto"]))
+    return {
+        "generado_en": datetime.now().isoformat(),
+        "total":       len(todos),
+        "altos":       sum(1 for c in todos if c["nivel"] == "ALTO"),
+        "medios":      sum(1 for c in todos if c["nivel"] == "MEDIO"),
+        "monto_total": sum(c["monto"] for c in todos),
+        "apellido_sin_publicar": len(cruces_n2),
+        "por_area":    {a: {"total": sum(1 for c in todos if c.get("area") == a),
+                            "altos": sum(1 for c in todos if c.get("area") == a and c["nivel"] == "ALTO")}
+                        for a in PERSONAL_AREAS},
+        "cruces":      todos[:100],
+    }
+
+
 # ── Main ──────────────────────────────────────────────────────────────────────
 def main():
     log.info("=" * 60)
@@ -458,37 +479,11 @@ def main():
 
     if not contratos:
         log.warning("No se encontraron contratos con CUIT. Verificar rutas de datos.")
-        resultado = {
-            "generado_en": datetime.now().isoformat(),
-            "total":       0,
-            "altos":       0,
-            "medios":      0,
-            "monto_total": 0,
-            "cruces":      [],
-        }
+        resultado = armar_resultado([], [], [])
     else:
-        cruces_n1 = nivel1(personal, contratos)
-        cruces_n2 = nivel2(personal, contratos)
-        cruces_n3 = nivel3(contratos)
-
-        todos = cruces_n1 + cruces_n2 + cruces_n3
-        todos.sort(key=lambda x: (0 if x["nivel"] == "ALTO" else 1, -x["monto"]))
-
-        monto_total = sum(c["monto"] for c in todos)
-        altos  = sum(1 for c in todos if c["nivel"] == "ALTO")
-        medios = sum(1 for c in todos if c["nivel"] == "MEDIO")
-
-        resultado = {
-            "generado_en": datetime.now().isoformat(),
-            "total":       len(todos),
-            "altos":       altos,
-            "medios":      medios,
-            "monto_total": monto_total,
-            "por_area":    {a: {"total": sum(1 for c in todos if c.get("area") == a),
-                                "altos": sum(1 for c in todos if c.get("area") == a and c["nivel"] == "ALTO")}
-                            for a in PERSONAL_AREAS},
-            "cruces":      todos[:100],
-        }
+        resultado = armar_resultado(nivel1(personal, contratos),
+                                    nivel2(personal, contratos),
+                                    nivel3(contratos))
 
     os.makedirs(os.path.dirname(OUTPUT_JSON), exist_ok=True)
     with open(OUTPUT_JSON, "w", encoding="utf-8") as f:

@@ -14,7 +14,7 @@ El Monitor de Transparencia PEN es un portal web que reúne, en un solo lugar y 
 
 Todos los datos provienen de fuentes públicas oficiales. El portal no requiere registro.
 
-> **Importante:** las alertas son indicadores algorítmicos de riesgo, no acusaciones. Una coincidencia de apellido entre un funcionario y un proveedor puede ser casual. El Monitor señala patrones que merecen revisión; no determina responsabilidades.
+> **Importante:** las alertas son indicadores algorítmicos de riesgo, no acusaciones. Una coincidencia de apellido entre un funcionario y un proveedor puede ser casual, y por eso no se publica. El Monitor señala patrones que merecen revisión; no determina responsabilidades.
 
 ## 2. Páginas del portal
 
@@ -47,10 +47,9 @@ Las alertas las genera `scripts/generar_cruces_pen.py` todas las noches, cruzand
 | Nivel | Cruce | Cuándo se activa |
 |---|---|---|
 | Alto | CUIL igual a CUIT | El CUIL de un funcionario es idéntico al CUIT de un proveedor adjudicado: la misma persona es funcionario y proveedor. |
-| Medio | Apellido en razón social | El apellido del funcionario aparece en el nombre del proveedor. |
 | Medio | Proveedor multi-organismo | Un mismo CUIT tiene contratos en la JGM y en al menos otro organismo del PEN. |
 
-Para reducir falsos positivos, el cruce por apellido:
+**Coincidencias de apellido:** no se publican. Que un apellido aparezca en una razón social no alcanza para vincular a una persona, y un homónimo quedaría señalado. El sitio solo informa cuántas quedan sin confirmar. Para contarlas, el cruce:
 
 - Ignora apellidos de menos de 4 letras y una lista de apellidos muy frecuentes en Argentina (González, Rodríguez, Pérez, etc.) o que también son nombres de pila (Martín, Daniel, Lorenzo, etc.).
 - Si el proveedor es una persona humana (CUIT 20, 23, 24 o 27), exige que el apellido esté al principio o al final del nombre, no en el medio, donde suele ser un segundo nombre.
@@ -69,7 +68,6 @@ La página **Grafo** (`grafos_nodos.html`) dibuja las mismas alertas como una re
 
 Las líneas indican el tipo de cruce:
 
-- **Coincidencia de apellido** (roja): el apellido del funcionario aparece en el nombre del proveedor, con los filtros descritos arriba. Es una señal para revisar y **no prueba parentesco**. Hasta noviembre de 2026 el grafo la rotulaba "parentesco"; se corrigió porque el cruce solo compara textos.
 - **Vínculo societario** (naranja) y **flujo de fondos** (violeta), cuando el motor de cruce los detecta.
 
 Las líneas punteadas son alertas de nivel medio o bajo y las continuas, de nivel alto. Los filtros permiten elegir el tipo de vínculo y el nivel, y el buscador ubica un nodo por nombre o CUIT. El botón **ES / EN** del encabezado cambia el idioma de la página; `grafos_nodos.html?lang=en` la abre en inglés.

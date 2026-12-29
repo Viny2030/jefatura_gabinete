@@ -504,7 +504,7 @@ footer a { color: var(--accent); text-decoration: none; }
     <div class="kpi-card">
       <div class="kpi-label">Riesgo medio</div>
       <div class="kpi-val" data-kpi="alertas_medio">—</div>
-      <div class="kpi-sub">coincidencia apellido</div>
+      <div class="kpi-sub">proveedor multi-organismo</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Monto involucrado</div>
@@ -520,7 +520,7 @@ footer a { color: var(--accent); text-decoration: none; }
     <div class="ph"><h2>Metodología</h2></div>
     <div class="pb" style="font-size:12px;color:var(--muted);line-height:1.8">
       <p><strong style="color:var(--text)">Nivel 1 — CUIL exacto:</strong> el CUIL del funcionario aparece como CUIT proveedor. Riesgo <span style="color:var(--alta);font-weight:700">ALTO</span>.</p>
-      <p><strong style="color:var(--text)">Nivel 2 — Apellido:</strong> coincidencia con razón social o representante del proveedor. Riesgo <span style="color:var(--media);font-weight:700">MEDIO</span>.</p>
+      <p><strong style="color:var(--text)">Nivel 2 — Apellido:</strong> <span>no se publica: un apellido en una razón social no alcanza para vincular a una persona. Coincidencias sin confirmar en las tres áreas:</span> <span data-apellido-n>—</span></p>
       <p><strong style="color:var(--text)">Nivel 3 — Inter-organismos:</strong> cruce entre JGM, SGP y Presidencia. Solo detectable con monitoreo unificado.</p>
     </div>
   </div>
@@ -1076,6 +1076,12 @@ function esPesos(c) { return !c.moneda || c.moneda === 'ARS'; }
 <script>
 // ── Indicadores calculados desde los datos publicados ────────────────────────
 // Antes estas tarjetas tenían números fijos escritos en el HTML. Ahora todos
+function contarApellidoSinPublicar(d) {
+  document.querySelectorAll('[data-apellido-n]').forEach(function(e) {
+    e.textContent = d && d.apellido_sin_publicar != null ? d.apellido_sin_publicar : '—';
+  });
+}
+
 // los elementos con data-kpi se completan a partir de allC / allP / cruces.json.
 function actualizarArea(area) {
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function(ch){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]; }); }
@@ -1125,12 +1131,13 @@ function actualizarArea(area) {
          'estimación por jerarquía, no dato oficial');
 
   fetch('data/cruces.json', {cache: 'no-cache'}).then(function(r){ return r.json(); }).then(function(d) {
+    contarApellidoSinPublicar(d);
     var lista = (d.cruces || []).filter(function(c){ return (c.area || 'jgm') === area; });
     var altos = lista.filter(function(c){ return c.nivel === 'ALTO'; });
     var montoC = lista.reduce(function(s, c){ return s + (c.monto || 0); }, 0);
     setKpi('alertas', n(lista.length), n(altos.length) + ' de nivel alto');
     setKpi('alertas_alto', n(altos.length), 'CUIL = CUIT');
-    setKpi('alertas_medio', n(lista.length - altos.length), 'coincidencia de apellido');
+    setKpi('alertas_medio', n(lista.length - altos.length), 'proveedor multi-organismo');
     setKpi('alertas_monto', montoC ? fmt(montoC) : '—', 'ARS en contratos alertados');
 
     var resumen = document.getElementById('alertas-resumen');
@@ -1166,7 +1173,7 @@ function actualizarArea(area) {
         + (c.link ? '<span><a href="' + esc(String(c.link).split(' ')[0]) + '" target="_blank" rel="noopener" title="' + esc(c.link) + '">Ver fuente ↗</a></span>' : '')
         + '</div></div>';
     }).join('')
-    + '<div style="font-size:11px;color:var(--muted);margin-top:8px">Indicador algorítmico de riesgo (coincidencia de CUIL o apellido). No es una acusación ni determina responsabilidad.</div>';
+    + '<div style="font-size:11px;color:var(--muted);margin-top:8px">Indicador algorítmico de riesgo (coincidencia de CUIL o proveedor multi-organismo). No es una acusación ni determina responsabilidad.</div>';
   }).catch(function() {
     setKpi('alertas', '—', 'cruces no disponibles');
     var r = document.getElementById('alertas-resumen');

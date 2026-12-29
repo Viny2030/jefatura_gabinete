@@ -62,10 +62,10 @@ PERSONAL_JGM = [
      "organismo": "Jefatura de Gabinete de Ministros", "cuil": None},
 ]
 CRUCES = {"cruces": [
-    {"nivel": "MEDIO", "area": "jgm", "tipo": "Apellido en razón social — posible vínculo",
+    {"nivel": "MEDIO", "area": "jgm", "tipo": "CUIL/CUIT exacto — Funcionario activo / Proveedor",
      "funcionario": "SICILIA, Federico Esteban", "empresa": "EMBOTELLADORA SICILIA SRL",
      "cuit": "30717087549", "organismo": "15 - Compras"},
-    {"nivel": "MEDIO", "area": "presidencia", "tipo": "Apellido en razón social — posible vínculo",
+    {"nivel": "MEDIO", "area": "presidencia", "tipo": "CUIL/CUIT exacto — Funcionario activo / Proveedor",
      "funcionario": "GALLI, Juan Manuel", "empresa": "Alejandro Luis Galli", "cuit": "20184140757"},
 ]}
 
