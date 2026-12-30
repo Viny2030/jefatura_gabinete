@@ -13,10 +13,15 @@ import os
 import pytest
 import requests
 
-BASE_URL = os.environ.get(
-    "LIVE_URL",
-    "https://jefatura.ecosistematransparencia.com.ar"
-).rstrip("/")
+def normalizar_url(url: str) -> str:
+    """Acepta una dirección sin esquema o con espacios, como suele pegarse en SMOKE_URL."""
+    url = url.strip().rstrip("/")
+    return url if "://" in url else f"https://{url}"
+
+
+BASE_URL = normalizar_url(
+    os.environ.get("LIVE_URL", "https://jefatura.ecosistematransparencia.com.ar")
+)
 
 TIMEOUT = 20  # segundos
 
