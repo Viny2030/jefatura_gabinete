@@ -1,7 +1,14 @@
 """
 conftest.py — Fixtures compartidas para todos los tests del Monitor JGM.
 """
+import os
+
 import pytest
+
+# api_server lee DATABASE_URL al importarse, y el primer test que lo importa fija el valor
+# para toda la sesión. Se vacía acá, antes de cargar cualquier módulo de prueba, para que
+# los tests nunca usen la base real aunque el entorno (o CI) traiga la variable.
+os.environ["DATABASE_URL"] = ""
 
 # ── Datos de ejemplo reutilizables ────────────────────────────────────────────
 
