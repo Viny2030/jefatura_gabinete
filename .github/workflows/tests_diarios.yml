@@ -74,6 +74,11 @@ jobs:
     name: Smoke Tests Railway
     runs-on: ubuntu-latest
     needs: unit-tests
+    outputs:
+      bloqueado: ${{ steps.bloqueo.outputs.bloqueado }}
+    env:
+      # Para probar contra otra dirección: secreto o variable de repositorio SMOKE_URL.
+      LIVE_URL: ${{ secrets.SMOKE_URL || vars.SMOKE_URL || 'https://jefatura.ecosistematransparencia.com.ar' }}
 
     steps:
       - name: Checkout
@@ -88,8 +93,6 @@ jobs:
         run: pip install pytest requests
 
       - name: Ejecutar smoke tests
-        env:
-          LIVE_URL: https://jefatura.ecosistematransparencia.com.ar
         run: |
           pytest tests/test_live.py \
             -v \
@@ -97,7 +100,15 @@ jobs:
             --tb=short \
             --junitxml=test-results/smoke.xml \
             -p no:warnings
-        continue-on-error: true
+
+      - name: Detectar bloqueo de Cloudflare
+        id: bloqueo
+        if: failure()
+        run: |
+          if grep -q BLOQUEADO_POR_CLOUDFLARE test-results/smoke.xml 2>/dev/null; then
+            echo "bloqueado=true" >> "$GITHUB_OUTPUT"
+            echo "::error::Cloudflare bloqueó al runner; los smoke tests no llegaron a la app."
+          fi
 
       - name: Subir resultados
         if: always()
@@ -160,8 +171,31 @@ jobs:
             - Dependencias desactualizadas en requirements.txt
             - Regresion en pipeline.py
 
+      - name: Notificar bloqueo de Cloudflare
+        if: needs.smoke-tests.result == 'failure' && needs.smoke-tests.outputs.bloqueado == 'true'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.MAIL_USER }}
+          password: ${{ secrets.MAIL_PASS }}
+          to: viny01958@gmail.com
+          from: Monitor Tests JGM <${{ secrets.MAIL_USER }}>
+          subject: "Smoke tests BLOQUEADOS por Cloudflare - Monitor JGM ${{ steps.fecha.outputs.fecha }}"
+          body: |
+            Cloudflare respondió con un desafío anti-bots al runner de GitHub.
+            Los smoke tests no llegaron a la aplicación: no se sabe si está en pie.
+
+            Tests unitarios: OK
+            Smoke tests: NO SE PUDIERON CORRER
+
+            Ver logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+            Qué revisar: en Cloudflare, Security > Events, buscar el CF-RAY del log.
+
       - name: Notificar fallo smoke tests
-        if: needs.unit-tests.result == 'success' && needs.smoke-tests.result == 'failure'
+        if: needs.unit-tests.result == 'success' && needs.smoke-tests.result == 'failure' && needs.smoke-tests.outputs.bloqueado != 'true'
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
@@ -178,7 +212,7 @@ jobs:
             Tests unitarios: OK
             Smoke tests Railway: FALLARON
 
-            URL: https://jefatura.ecosistematransparencia.com.ar
+            URL: ${{ secrets.SMOKE_URL || vars.SMOKE_URL || 'https://jefatura.ecosistematransparencia.com.ar' }}
 
             Ver logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 

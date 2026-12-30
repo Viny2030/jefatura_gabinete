@@ -23,12 +23,34 @@ TIMEOUT = 20  # segundos
 
 # ─── helpers ─────────────────────────────────────────────────────────────────
 
+MARCA_BLOQUEO = "BLOQUEADO_POR_CLOUDFLARE"  # la busca tests_diarios.yml para elegir el correo
+
+
+def es_desafio_cloudflare(resp: requests.Response) -> bool:
+    """True si respondió el desafío anti-bots de Cloudflare y no la aplicación."""
+    if resp.headers.get("cf-mitigated", "").lower() == "challenge":
+        return True
+    return resp.status_code in (403, 429, 503) and "<title>Just a moment" in resp.text
+
+
+def pedir(metodo: str, path: str, **kwargs) -> requests.Response:
+    resp = requests.request(metodo, f"{BASE_URL}{path}", timeout=TIMEOUT, **kwargs)
+    if es_desafio_cloudflare(resp):
+        pytest.fail(
+            f"{MARCA_BLOQUEO}: {metodo} {path} devolvió {resp.status_code} "
+            f"(CF-RAY {resp.headers.get('cf-ray', 'sin dato')}). "
+            "La petición no llegó a la aplicación.",
+            pytrace=False,
+        )
+    return resp
+
+
 def get(path: str, **kwargs) -> requests.Response:
-    return requests.get(f"{BASE_URL}{path}", timeout=TIMEOUT, **kwargs)
+    return pedir("GET", path, **kwargs)
 
 
 def post(path: str, **kwargs) -> requests.Response:
-    return requests.post(f"{BASE_URL}{path}", timeout=TIMEOUT, **kwargs)
+    return pedir("POST", path, **kwargs)
 
 
 # ─── tests ───────────────────────────────────────────────────────────────────
@@ -175,13 +197,13 @@ class TestLiveCORS:
         )
 
     def test_preflight_options_no_falla(self):
-        resp = requests.options(
-            f"{BASE_URL}/api/health",
+        resp = pedir(
+            "OPTIONS",
+            "/api/health",
             headers={
                 "Origin": "https://example.com",
                 "Access-Control-Request-Method": "GET",
             },
-            timeout=TIMEOUT,
         )
         assert resp.status_code < 500, (
             f"Preflight CORS respondió con error {resp.status_code}"
