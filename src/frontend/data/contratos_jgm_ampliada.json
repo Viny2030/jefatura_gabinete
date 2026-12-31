@@ -1916,7 +1916,7 @@
     "objeto": "Mantenimiento ascensores CETT",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "27/11/2026 14:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2103,7 +2103,7 @@
     "objeto": "Servicio de mantenimiento y calibración de los sistemas de medición de gases del CETT - Córdoba",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "19/11/2026 15:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2358,7 +2358,7 @@
     "objeto": "Servicio de desinfección para el Centro Espacial Teófilo Tabanera - Córdoba",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "04/12/2026 14:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2783,7 +2783,7 @@
     "objeto": "Provisión de botellones de agua potable de mesa para consumo en ambas sedes de la CONAE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Preadjudicado",
     "fecha_apertura": "12/11/2026 11:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2834,7 +2834,7 @@
     "objeto": "Logística Integral para Transporte Multimodal del Satélite SABIA-Mar y Equipos de Soporte en Tierra",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "27/11/2026 11:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
@@ -2941,6 +2941,23 @@
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
   {
+    "numero_proceso": "15-0010-LPU26",
+    "organismo": "15 - Subgerencia de Compras y Contrataciones",
+    "proveedor": "Renovación de licenciamiento de la plataforma de ciberseguridad",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-12-28",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Renovación de licenciamiento de la plataforma de ciberseguridad",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "28/12/2026 15:00 Hrs.",
+    "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
+  },
+  {
     "numero_proceso": "15-0011-CDI23",
     "organismo": "15 - Subgerencia de Compras y Contrataciones",
     "proveedor": "Servicio de reparación equipo PRO-SPOT",
@@ -3023,6 +3040,23 @@
     "gestion": "Pre-Milei",
     "estado": "Adjudicado",
     "fecha_apertura": "04/09/2023 15:00 Hrs.",
+    "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
+  },
+  {
+    "numero_proceso": "15-0011-LPU26",
+    "organismo": "15 - Subgerencia de Compras y Contrataciones",
+    "proveedor": "Servicio de seguridad privada para la Sede Central y el Centro Espacial Punta In",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-12-28",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Servicio de seguridad privada para la Sede Central y el Centro Espacial Punta Indio",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "28/12/2026 11:00 Hrs.",
     "organismo_saf": "106 - Comisión Nacional de Actividades Espaciales (CONAE)"
   },
   {
@@ -6931,7 +6965,7 @@
     "objeto": "Servicio Plataforma Digital y Subasta Online de Turnos Cotos de Caza – PN Lanín y Nahuel Huapi",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "26/11/2026 11:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -9430,7 +9464,7 @@
     "objeto": "Servicio de mantenimiento de ascensores",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "05/11/2026 10:00 Hrs.",
     "organismo_saf": "107 - Administración de Parques Nacionales"
   },
@@ -18933,7 +18967,7 @@
     "objeto": "Adquisición de Artículos de Librería para el uso de la AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "20/11/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -19035,7 +19069,7 @@
     "objeto": "Adquisición de UNA (1) UPS y CUATRO (4) bancos de baterías.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "En Evaluacion",
     "fecha_apertura": "02/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -19290,7 +19324,7 @@
     "objeto": "Adquisición de QUINCE (15) Teléfonos Celulares Gama Media/Alta y accesorios para AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "04/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -19375,7 +19409,7 @@
     "objeto": "Servicio de mantenimiento preventivo y correctivo de equipos de aire acondicionado para la AABE.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Preadjudicado",
     "fecha_apertura": "04/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -20344,7 +20378,7 @@
     "objeto": "Venta Inmueble Calle Lavalle N° 605/13/23/27/31/33, esquina Florida 502/08/12/18/20/24 UF 105. CABA",
     "ejercicio": 2025,
     "gestion": "Adorni",
-    "estado": "Desierto",
+    "estado": "Dejado Sin Efecto",
     "fecha_apertura": "11/11/2025 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21454,6 +21488,23 @@
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
+    "numero_proceso": "392-0063-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Vehículo ANSES - Marca: Volkswagen, Modelo: Vento 2.5 Sedan 4ptas, Año: 2012, Do",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-29",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Vehículo ANSES - Marca: Volkswagen, Modelo: Vento 2.5 Sedan 4ptas, Año: 2012, Dominio: LIL399",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "29/12/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
     "numero_proceso": "392-0064-SPU25",
     "organismo": "392/000 - Dirección General de Administración - AABE",
     "proveedor": "CONSULTATIO S.A.",
@@ -21483,7 +21534,7 @@
     "objeto": "Venta Vehículo Marca: Mercedes Benz, Modelo:  Sprinter 415 Cdi-C 3665 Te, Año: 2013, DOMINIO: NIE273",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Fracasado",
     "fecha_apertura": "17/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21602,7 +21653,7 @@
     "objeto": "Venta del Vehículo MARCA: PEUGEOT PARTNER PATAGÓNICA, DOMINIO: LOD 342, AÑO: 2.012.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Evaluacion",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "06/11/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -21772,7 +21823,7 @@
     "objeto": "Venta Vehiculo MARCA: MERCEDES BENZ, MODELO: SPRINTER 415 CDI-C 3665 TE, AÑO: 2013, DOMINIO: NIE277",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "En Apertura",
+    "estado": "Fracasado",
     "fecha_apertura": "17/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -22437,6 +22488,23 @@
     "gestion": "Adorni",
     "estado": "Desierto",
     "fecha_apertura": "10/02/2026 12:00 Hrs.",
+    "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
+  },
+  {
+    "numero_proceso": "392-0098-SPU26",
+    "organismo": "392/000 - Dirección General de Administración - AABE",
+    "proveedor": "Venta inmueble sito en la calle Argerich nº 5855/59/61/63/65/67/69/71-UF “4”, Vi",
+    "cuit": "",
+    "tipo_contratacion": "Subasta Pública",
+    "fecha_adjudicacion": "2026-12-28",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Venta inmueble sito en la calle Argerich nº 5855/59/61/63/65/67/69/71-UF “4”, Villa Pueyrredón, CABA",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "Desierto",
+    "fecha_apertura": "28/12/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
   {
@@ -23387,7 +23455,7 @@
     "objeto": "Venta Vehículo Marca:  Ford Focus Edge Sedan 1.8 L N - Año: 2.005 -",
     "ejercicio": 2026,
     "gestion": "Adorni",
-    "estado": "Desierto",
+    "estado": "Dejado Sin Efecto",
     "fecha_apertura": "25/06/2026 12:00 Hrs.",
     "organismo_saf": "205 - Agencia de Administración de Bienes del Estado (AABE)"
   },
@@ -26260,7 +26328,7 @@
     "objeto": "Servicio de locación, mantenimiento y gestión integral de impresiones digitales.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "20/11/2026 12:00 Hrs.",
     "organismo_saf": "209 - Agencia de Acceso a la Información Pública"
   },

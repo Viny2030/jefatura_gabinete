@@ -108,7 +108,7 @@
     "objeto": "Adquisición de artículos de librería",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Disponible Para Adjudicar",
     "fecha_apertura": "30/09/2026 13:00 Hrs."
   },
   {
@@ -860,7 +860,7 @@
     "objeto": "ADQUISICIÓN DE LIBROS PARA EL MNBA",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Preadjudicado",
+    "estado": "Fracasado",
     "fecha_apertura": "15/10/2026 13:00 Hrs."
   },
   {
@@ -4588,7 +4588,7 @@
     "objeto": "Licencias Veeam",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "13/11/2026 09:00 Hrs."
   },
   {
@@ -4718,6 +4718,22 @@
     "gestion": "Pre-Milei",
     "estado": "Dejado Sin Efecto",
     "fecha_apertura": "20/10/2023 12:00 Hrs."
+  },
+  {
+    "numero_proceso": "300-0005-LPU26",
+    "organismo": "300/000 - Dirección General de Administración - SECLyT",
+    "proveedor": "Licencias Trellix y Skyhigh",
+    "cuit": "",
+    "tipo_contratacion": "Licitación Pública",
+    "fecha_adjudicacion": "2026-12-28",
+    "monto_adjudicado": null,
+    "moneda": "",
+    "fecha_perfeccionamiento": "",
+    "objeto": "Licencias Trellix y Skyhigh",
+    "ejercicio": 2026,
+    "gestion": "Santilli",
+    "estado": "En Apertura",
+    "fecha_apertura": "28/12/2026 10:00 Hrs."
   },
   {
     "numero_proceso": "300-0006-CDI23",
@@ -5052,7 +5068,7 @@
     "objeto": "Servicio de mantenimiento predictivo, preventivo y correctivo de UN ascensor -Sede Campichuelo.",
     "ejercicio": 2026,
     "gestion": "Santilli",
-    "estado": "Disponible Para Adjudicar",
+    "estado": "Adjudicado",
     "fecha_apertura": "03/11/2026 10:00 Hrs."
   },
   {

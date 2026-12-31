@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-30 19:04",
+  "generado": "2026-12-31 19:32",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
-  "total_contratos": 821,
+  "total_contratos": 822,
   "total_personal": 1360,
   "ramas": {
     "jgm": {
@@ -17,7 +17,7 @@
     },
     "sgp": {
       "contratos": 272,
-      "contratos_adjudicados": 221,
+      "contratos_adjudicados": 226,
       "contratos_con_monto": 198,
       "personal": 141,
       "personal_identificado": 119,
@@ -26,8 +26,8 @@
       "contratos_usd": 30
     },
     "presidencia": {
-      "contratos": 363,
-      "contratos_adjudicados": 242,
+      "contratos": 364,
+      "contratos_adjudicados": 244,
       "contratos_con_monto": 238,
       "personal": 509,
       "personal_identificado": 256,
@@ -37,15 +37,15 @@
     }
   },
   "jgm_ampliada": {
-    "procesos": 1553,
-    "adjudicados": 1031,
+    "procesos": 1557,
+    "adjudicados": 1033,
     "con_monto": 970,
     "monto_ars": 161416821920.62,
     "monto_usd": 422275363.08,
     "organismos": [
       {
         "organismo": "205 - Agencia de Administración de Bienes del Estado (AABE)",
-        "procesos": 472,
+        "procesos": 474,
         "adjudicados": 233,
         "con_monto": 219,
         "monto_ars": 109609808110.17001,
@@ -53,10 +53,10 @@
       },
       {
         "organismo": "106 - Comisión Nacional de Actividades Espaciales (CONAE)",
-        "procesos": 244,
+        "procesos": 246,
         "adjudicados": 178,
         "con_monto": 177,
-        "monto_ars": 8492479721.17,
+        "monto_ars": 8492479721.170001,
         "monto_usd": 5017594.44
       },
       {
@@ -70,7 +70,7 @@
       {
         "organismo": "107 - Administración de Parques Nacionales",
         "procesos": 173,
-        "adjudicados": 129,
+        "adjudicados": 130,
         "con_monto": 126,
         "monto_ars": 8887086419.009998,
         "monto_usd": 5378574.25
@@ -110,7 +110,7 @@
       {
         "organismo": "209 - Agencia de Acceso a la Información Pública",
         "procesos": 51,
-        "adjudicados": 44,
+        "adjudicados": 45,
         "con_monto": 44,
         "monto_ars": 446220903.98,
         "monto_usd": 79808.52
