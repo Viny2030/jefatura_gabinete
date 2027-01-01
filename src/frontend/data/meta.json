@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31 19:32",
+  "generado": "2027-01-01 19:28",
   "fuente_contratos": "comprar",
   "csv_utilizado": "contratos_jgm.csv",
   "total_contratos": 822,
@@ -18,20 +18,20 @@
     "sgp": {
       "contratos": 272,
       "contratos_adjudicados": 226,
-      "contratos_con_monto": 198,
+      "contratos_con_monto": 201,
       "personal": 141,
       "personal_identificado": 119,
-      "monto_total": 7793268027.43,
+      "monto_total": 8281979378.530001,
       "monto_usd": 7376954.68,
       "contratos_usd": 30
     },
     "presidencia": {
       "contratos": 364,
       "contratos_adjudicados": 244,
-      "contratos_con_monto": 238,
+      "contratos_con_monto": 240,
       "personal": 509,
       "personal_identificado": 256,
-      "monto_total": 15319410944.660002,
+      "monto_total": 15413383260.320002,
       "monto_usd": 525709.0,
       "contratos_usd": 1
     }
@@ -39,9 +39,9 @@
   "jgm_ampliada": {
     "procesos": 1557,
     "adjudicados": 1033,
-    "con_monto": 970,
-    "monto_ars": 161416821920.62,
-    "monto_usd": 422275363.08,
+    "con_monto": 973,
+    "monto_ars": 161432661920.62,
+    "monto_usd": 422413363.08,
     "organismos": [
       {
         "organismo": "205 - Agencia de Administración de Bienes del Estado (AABE)",
@@ -71,9 +71,9 @@
         "organismo": "107 - Administración de Parques Nacionales",
         "procesos": 173,
         "adjudicados": 130,
-        "con_monto": 126,
-        "monto_ars": 8887086419.009998,
-        "monto_usd": 5378574.25
+        "con_monto": 128,
+        "monto_ars": 8892966419.009998,
+        "monto_usd": 5516574.25
       },
       {
         "organismo": "207 - Ente Nacional de Comunicaciones (ENACOM)",
@@ -111,8 +111,8 @@
         "organismo": "209 - Agencia de Acceso a la Información Pública",
         "procesos": 51,
         "adjudicados": 45,
-        "con_monto": 44,
-        "monto_ars": 446220903.98,
+        "con_monto": 45,
+        "monto_ars": 456180903.98,
         "monto_usd": 79808.52
       },
       {
@@ -126,7 +126,7 @@
     ]
   },
   "datos_al": {
-    "contratos": "2026-12-24",
+    "contratos": "2026-12-31",
     "personal": "2026-12-20",
     "nomina_regenerada_hoy": false
   }
